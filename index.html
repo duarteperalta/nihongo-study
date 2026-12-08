@@ -324,6 +324,12 @@ body:not(.has-audio) .speaktest{display:none}
 .backup .bk-txt{flex:1 1 320px}
 .backup.warn{border-color:color-mix(in srgb,var(--shu) 45%,transparent);background:color-mix(in srgb,var(--shu) 6%,var(--paper))}
 .bk-btns{flex:0 0 auto}
+details.how>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:32px}
+details.how>summary::-webkit-details-marker{display:none}
+details.how>summary h2{margin:0}
+details.how>summary::after{content:"";width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 6px 4px 0;transition:transform .15s}
+details.how[open]>summary::after{transform:rotate(-135deg);margin:4px 6px 0 0}
+details.how[open]>summary{margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -1540,8 +1546,9 @@ function viewStudy() {
     week.push(`<div class="d"><div class="c${on ? ' on' : ''}${i === 0 ? ' today' : ''}">${on ? d.getDate() : ''}</div>${d.toLocaleDateString('en-GB', { weekday: 'short' })}</div>`);
   }
   const conn = Store.mode === 'connecting' ? '<div class="banner">Loading your saved progress…</div>' : '';
-  const first = !S.cards.size ? `<div class="panel" style="margin-bottom:18px"><h2 style="margin-top:0">How it works</h2><p>New kanji arrive in JLPT order, N5 first, ${S.settings.newKanji} a day. Each card asks for the meaning and the key readings; grade yourself honestly and FSRS schedules the next review.</p><p>A word joins the word quiz once you have learned all of its kanji. If you already know a kanji, press <b>Easy</b> and it will come back in about a week.</p><p style="margin:0">Grammar follows the lessons of <i>Minna no Nihongo</i>, ${S.settings.newGrammar} points a day: read the rule, then do an exercise. Points you already know: answer, then press <b>Easy</b>.</p></div>` : '';
-  $('#view-study').innerHTML = `${conn}<h1>${esc(dateTxt)}</h1><p class="muted" style="margin-top:-6px">${sub}</p>${first}
+  const howOpen = LS.get('how') ?? !S.cards.size;
+  const first = true ? `<details class="panel how" id="how" style="margin-bottom:18px" ${howOpen ? 'open' : ''}><summary><h2>How it works</h2></summary><p>New kanji arrive in JLPT order, N5 first, ${S.settings.newKanji} a day. Each card asks for the meaning and the key readings; grade yourself honestly and FSRS schedules the next review.</p><p>A word joins the word quiz once you have learned all of its kanji. If you already know a kanji, press <b>Easy</b> and it will come back in about a week.</p><p style="margin:0">Grammar follows the lessons of <i>Minna no Nihongo</i>, ${S.settings.newGrammar} points a day: read the rule, then do an exercise. Points you already know: answer, then press <b>Easy</b>.</p></details>` : '';
+  $('#view-study').innerHTML = `${conn}<h1>${esc(dateTxt)}</h1><p class="muted" style="margin-top:-6px">${sub}</p>${first}${Store.mode === 'local' && !window.claude ? backupPanel() : ''}
     <div class="today">
       <article class="deckcard"><h2><span class="jp" lang="ja">漢</span>Kanji</h2>
         <div class="counts"><div class="due"><b>${fmtInt(due.k)}</b><span>due</span></div><div class="new"><b>${fmtInt(newK)}</b><span>new today</span></div><div><b>${fmtInt(startedK)}</b><span>of 2,136 started</span></div></div>
@@ -1555,12 +1562,14 @@ function viewStudy() {
         ${nextG ? `<p class="small muted" style="margin:0">Next new point: lesson ${gOf(nextG).l}, <a href="#g-${gOf(nextG).id}" lang="ja">${jpHTML(gOf(nextG).t)}</a></p>` : ''}
         <button class="btn primary" type="button" data-act="study" data-kind="grammar" ${due.g + newG ? '' : 'disabled'}>Study grammar</button></article>
     </div>
-    ${Store.mode === 'local' && !window.claude ? backupPanel() : ''}<div class="studyall"><button class="btn shu" type="button" data-act="study" data-kind="all" ${total ? '' : 'disabled'}>Study everything (${fmtInt(total)})</button>${moreOk ? '<button class="btn" type="button" data-act="extra">More new cards today</button>' : ''}</div>
+    <div class="studyall"><button class="btn shu" type="button" data-act="study" data-kind="all" ${total ? '' : 'disabled'}>Study everything (${fmtInt(total)})</button>${moreOk ? '<button class="btn" type="button" data-act="extra">More new cards today</button>' : ''}</div>
     <div class="grid2">
       <section class="panel"><h2 style="margin-top:0">${st.cur ? `${st.cur}-day streak` : 'Start a streak today'}</h2><div class="week">${week.join('')}</div><p class="small muted" style="margin:12px 0 0">${st.today ? 'Today is stamped.' : st.cur ? 'Study today to keep it going.' : 'Any study session stamps the day.'} Longest: ${st.best} ${st.best === 1 ? 'day' : 'days'}. Days start at ${pad2(S.settings.rollover)}:00. Practice does not count.</p></section>
       <section class="panel"><h2 style="margin-top:0">Kanji by JLPT level</h2><div class="lvls">${levelRows('k')}</div>${LEGEND}</section>
     </div>
     ${Store.mode === 'local' && window.claude ? '<p class="small muted" style="margin-top:18px">Progress is saved in this browser only. Open the page inside Claude while signed in to keep it in your account across devices.</p>' : ''}`;
+  const how = $('#how');
+  if (how) how.addEventListener('toggle', () => LS.set('how', how.open));
   const f2 = $('#importFile2');
   if (f2) f2.addEventListener('change', importBackup);
 }
