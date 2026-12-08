@@ -320,6 +320,10 @@ body:not(.has-audio) .speaktest{display:none}
 .wv{margin:0}.wv.ok{color:var(--ok)}.wv.bad{color:var(--shu)}.wv.minor{color:var(--learn)}
 .btn.small{min-height:38px;padding:6px 12px;font-size:14px}
 .opts .jp rt{font-size:.5em}
+.backup{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.backup .bk-txt{flex:1 1 320px}
+.backup.warn{border-color:color-mix(in srgb,var(--shu) 45%,transparent);background:color-mix(in srgb,var(--shu) 6%,var(--paper))}
+.bk-btns{flex:0 0 auto}
 </style>
 </head>
 <body>
@@ -398,7 +402,7 @@ const S = {
   cards: new Map(), days: {}, settings: null, ready: false, prac: null,
   gram: [], gById: new Map(), gOrder: [], lastQ: new Map(),
 };
-const DEFAULTS = { newKanji: 10, newWords: 10, newReverse: 10, newGrammar: 5, retention: 0.9, rollover: 4, voice: 'auto', rate: 0.9, romaji: false, furi: true, extra: { day: '', k: 0, r: 0, p: 0, g: 0 }, u: 0, resetAt: 0 };
+const DEFAULTS = { newKanji: 10, newWords: 10, newReverse: 10, newGrammar: 5, retention: 0.9, rollover: 4, voice: 'auto', rate: 0.9, romaji: false, furi: true, backupNag: true, extra: { day: '', k: 0, r: 0, p: 0, g: 0 }, u: 0, resetAt: 0 };
 function normalizeSettings(s) {
   const o = Object.assign({}, DEFAULTS, s || {});
   const int = (v, a, b, d) => { v = Math.round(Number(v)); return Number.isFinite(v) ? Math.max(a, Math.min(b, v)) : d; };
@@ -407,7 +411,7 @@ function normalizeSettings(s) {
   o.retention = Math.max(0.75, Math.min(0.97, Number(o.retention) || 0.9));
   o.rate = Math.max(0.7, Math.min(1.3, Number(o.rate) || 0.9));
   if (!['auto', 'device', 'claude', 'off'].includes(o.voice)) o.voice = 'auto';
-  o.romaji = !!o.romaji; o.furi = o.furi !== false;
+  o.romaji = !!o.romaji; o.furi = o.furi !== false; o.backupNag = o.backupNag !== false;
   o.extra = Object.assign({ day: '', k: 0, r: 0, p: 0, g: 0 }, o.extra || {});
   return o;
 }
@@ -878,11 +882,13 @@ function openSession(o) {
 function closeSession() {
   clearTimeout(SES.waitTimer);
   unbindInput();
+  const answered = !SES.practice && SES.n > 0;
   SES.on = false; SES.cur = null;
   $('#session').hidden = true;
   document.documentElement.style.overflow = '';
   Store.flushNow();
   render();
+  if (answered) askBackupAfterSession();
 }
 function nextCard() {
   clearTimeout(SES.waitTimer);
@@ -1450,6 +1456,30 @@ function viewGrammarPoint(pid) {
     <div class="row" style="justify-content:space-between;margin-top:18px">${prev ? `<a class="btn ghost" href="#g-${prev.id}">← <span lang="ja">${jpHTML(prev.t)}</span></a>` : '<span></span>'}${next ? `<a class="btn ghost" href="#g-${next.id}"><span lang="ja">${jpHTML(next.t)}</span> →</a>` : ''}</div>`;
 }
 
+// ---------------------------------------------------------------- backups (browser-only progress)
+const totalAnswers = () => Object.keys(S.days).reduce((n, k) => n + aggN(dayTotals(k)), 0);
+const backupInfo = () => LS.get('backup') || { t: 0, n: 0 };
+const unsavedAnswers = () => Math.max(0, totalAnswers() - backupInfo().n);
+function markBackup() { LS.set('backup', { t: Date.now(), n: totalAnswers() }); }
+function agoText(t) {
+  if (!t) return 'never';
+  const d = Math.floor((Date.now() - t) / 86400e3);
+  if (d <= 0) return 'today';
+  return d === 1 ? 'yesterday' : `${d} days ago`;
+}
+function backupPanel() {
+  const b = backupInfo(), u = unsavedAnswers(), warn = u > 0 && (!b.t || Date.now() - b.t > 86400e3);
+  return `<section class="panel backup${warn ? ' warn' : ''}" aria-labelledby="bkT">
+    <div class="bk-txt"><h2 id="bkT" style="margin:0">Your progress lives in this browser</h2>
+      <p class="small" style="margin:4px 0 0">${!b.t && !u ? 'Nothing to back up yet.' : `Last backup: <b>${agoText(b.t)}</b>${u ? ` · ${fmtInt(u)} ${u === 1 ? 'answer' : 'answers'} not in a backup yet` : ' · everything is backed up'}.`} Clearing the browser’s data erases progress that isn’t in a backup. A backup file also moves your progress to another device.</p></div>
+    <div class="row bk-btns"><button class="btn ${warn ? 'primary' : ''}" type="button" data-act="export">Save backup</button><label class="btn" for="importFile2">Restore backup</label><input id="importFile2" type="file" accept=".json,application/json" hidden></div></section>`;
+}
+async function askBackupAfterSession() {
+  if (Store.mode !== 'local' || !S.settings.backupNag || !unsavedAnswers()) return;
+  const u = unsavedAnswers();
+  if (await confirmDlg('Save a backup?', `Your progress is saved in this browser only. ${fmtInt(u)} ${u === 1 ? 'answer is' : 'answers are'} not in a backup yet. Save a backup file now?`, 'Save backup')) exportBackup();
+}
+
 // ---------------------------------------------------------------- shared UI bits
 let toastTimer = 0;
 function toast(msg) {
@@ -1525,12 +1555,14 @@ function viewStudy() {
         ${nextG ? `<p class="small muted" style="margin:0">Next new point: lesson ${gOf(nextG).l}, <a href="#g-${gOf(nextG).id}" lang="ja">${jpHTML(gOf(nextG).t)}</a></p>` : ''}
         <button class="btn primary" type="button" data-act="study" data-kind="grammar" ${due.g + newG ? '' : 'disabled'}>Study grammar</button></article>
     </div>
-    <div class="studyall"><button class="btn shu" type="button" data-act="study" data-kind="all" ${total ? '' : 'disabled'}>Study everything (${fmtInt(total)})</button>${moreOk ? '<button class="btn" type="button" data-act="extra">More new cards today</button>' : ''}</div>
+    ${Store.mode === 'local' && !window.claude ? backupPanel() : ''}<div class="studyall"><button class="btn shu" type="button" data-act="study" data-kind="all" ${total ? '' : 'disabled'}>Study everything (${fmtInt(total)})</button>${moreOk ? '<button class="btn" type="button" data-act="extra">More new cards today</button>' : ''}</div>
     <div class="grid2">
       <section class="panel"><h2 style="margin-top:0">${st.cur ? `${st.cur}-day streak` : 'Start a streak today'}</h2><div class="week">${week.join('')}</div><p class="small muted" style="margin:12px 0 0">${st.today ? 'Today is stamped.' : st.cur ? 'Study today to keep it going.' : 'Any study session stamps the day.'} Longest: ${st.best} ${st.best === 1 ? 'day' : 'days'}. Days start at ${pad2(S.settings.rollover)}:00. Practice does not count.</p></section>
       <section class="panel"><h2 style="margin-top:0">Kanji by JLPT level</h2><div class="lvls">${levelRows('k')}</div>${LEGEND}</section>
     </div>
-    ${Store.mode === 'local' ? `<p class="small muted" style="margin-top:18px">Progress is saved in this browser only${window.claude ? '. Open the page inside Claude while signed in to keep it in your account across devices.' : ', so export a backup now and then from <a href="#options">Options</a>.'}</p>` : ''}`;
+    ${Store.mode === 'local' && window.claude ? '<p class="small muted" style="margin-top:18px">Progress is saved in this browser only. Open the page inside Claude while signed in to keep it in your account across devices.</p>' : ''}`;
+  const f2 = $('#importFile2');
+  if (f2) f2.addEventListener('change', importBackup);
 }
 
 // ---------------------------------------------------------------- practice
@@ -1774,6 +1806,7 @@ function viewOptions() {
       <div class="opt"><label for="o-voice">Voice</label><select id="o-voice" data-set="voice">${[['auto', 'Automatic'], ['device', 'This device'], ['claude', 'Claude voice'], ['off', 'Off']].map(([v, l]) => `<option value="${v}" ${v === s.voice ? 'selected' : ''}>${l}</option>`).join('')}</select><span class="d">${voiceInfo}</span></div>
       <div class="opt"><label for="o-rate">Speed: <b id="ratev">${s.rate.toFixed(2)}×</b></label><input id="o-rate" type="range" min="0.7" max="1.2" step="0.05" value="${s.rate}" data-set="rate"><span class="d"><button class="btn speaktest" type="button" data-act="say" data-say="がっこう">Play a test word (学校)</button></span></div>
       <div class="opt"><label for="o-romaji">Show romaji next to readings</label><span class="switch"><input id="o-romaji" type="checkbox" data-set="romaji" ${s.romaji ? 'checked' : ''}><i></i></span></div>
+      ${Store.mode === 'local' ? `<div class="opt"><label for="o-bnag">Ask to save a backup after each study session</label><span class="switch"><input id="o-bnag" type="checkbox" data-set="backupNag" ${s.backupNag ? 'checked' : ''}><i></i></span><span class="d">Only when there are answers not yet in a backup.</span></div>` : ''}
       <div class="opt"><label for="o-furi">Furigana in grammar sentences</label><span class="switch"><input id="o-furi" type="checkbox" data-set="furi" ${s.furi ? 'checked' : ''}><i></i></span></div>
       <div class="opt"><span>Ask Claude</span><span class="chip">${AI.sample ? 'available' : 'not here'}</span><span class="d">${AI.sample ? 'In grammar, “Write your own sentence” has Claude check sentences you write.' : 'Open this app inside Claude while signed in to have Claude check sentences you write in grammar.'}</span></div>
     </section>
@@ -1805,14 +1838,22 @@ function onSetting(e) {
 }
 async function exportBackup() {
   const data = JSON.stringify({ app: 'joyo-kanji', v: 1, exported: new Date().toISOString(), settings: S.settings, cards: [...S.cards], days: S.days });
-  const name = 'joyo-kanji-backup-' + dk(new Date()) + '.json';
+  const name = 'nihongo-study-backup-' + dk(new Date()) + '.json';
+  if (!window.claude) {
+    try {
+      const url = URL.createObjectURL(new Blob([data], { type: 'application/json' })), a = document.createElement('a');
+      a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      markBackup(); render(); toast('Backup saved to your downloads: ' + name); return;
+    } catch (e) { /* fall through to copying */ }
+  }
   let dl = null;
   try { dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { dl = null; }
   if (dl) {
-    try { await dl.save({ filename: name, data }); toast('Backup saved.'); return; }
+    try { await dl.save({ filename: name, data }); markBackup(); render(); toast('Backup saved.'); return; }
     catch (e) { if (e && e.code === 'declined') return; if (e && e.code === 'host_unavailable') toast('This app cannot save files. Copying the backup instead.'); }
   }
-  try { await navigator.clipboard.writeText(data); toast('Backup copied to the clipboard. Paste it into a text file to keep it.'); }
+  try { await navigator.clipboard.writeText(data); markBackup(); render(); toast('Backup copied to the clipboard. Paste it into a text file to keep it.'); }
   catch (e) { toast('Could not save or copy the backup here. Try from a browser.'); }
 }
 async function importBackup(e) {
@@ -1826,6 +1867,7 @@ async function importBackup(e) {
     for (const [id, c] of o.cards) if (typeof id === 'string' && Array.isArray(c) && c.length >= 11 && cardExists(id)) { S.cards.set(id, [...c.slice(0, 10), t]); Store.cardChanged(id); }
     if (isObj(o.days)) for (const [day, devs] of Object.entries(o.days)) { if (!/^\d{4}-\d\d-\d\d$/.test(day) || !isObj(devs)) continue; const tgt = S.days[day] || (S.days[day] = {}); for (const [dev, a] of Object.entries(devs)) { if (dev === Store.dev && tgt[dev]) continue; tgt[dev] = normAgg(a); Store.patch('days-' + day.slice(0, 4), { d: { [day]: { [dev]: tgt[dev] } } }); } }
     Store.flushNow();
+    markBackup();
     toast('Backup imported.');
     render();
   } catch (err) { toast('Import failed: ' + (err.message || 'unreadable file')); }
