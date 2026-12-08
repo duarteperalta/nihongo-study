@@ -1,0 +1,339 @@
+L 1
+@ N1 は N2 です | Saying what something or someone is
+= は marks the topic (it is read "wa"). です closes a polite statement: "N1 is N2". Japanese has no separate word for "a" or "the", and the same form covers "am", "is" and "are".
+e わたしは 学生[がくせい]です。 | I am a student.
+e アナさんは エンジニアです。 | Ana is an engineer.
+c わたし＿＿ 会社員[かいしゃいん]です。 | は / を / に / で | I am an office worker.
+c たなかさんは 先生[せんせい]＿＿。 | です / ます / か / の | Mr Tanaka is a teacher.
+o わたしは / ポルトガル人[じん] / です。 | I am Portuguese.
+
+@ N1 は N2 じゃありません | Saying what something is not
+= The negative of です is じゃありません (in writing often ではありません). The topic stays marked with は.
+e わたしは 先生[せんせい]じゃありません。 | I am not a teacher.
+c トムさんは 学生[がくせい]＿＿。 | じゃありません / じゃです / ありません / ですじゃ | Tom is not a student.
+t わたしは 医者[いしゃ]＿＿。（negative of です） | じゃありません / ではありません | I am not a doctor.
+o すずきさんは / エンジニア / じゃありません。 | Ms Suzuki is not an engineer.
+
+@ Questions with か | Turning a statement into a question
+= Put か at the end of a polite sentence to make a yes/no question. Answer with はい、そうです or いいえ、～じゃありません. A question word such as だれ or なん can take the place of the noun you are asking about.
+e アナさんは 学生[がくせい]ですか。 | Is Ana a student?
+e あの 方[かた]は だれですか。 | Who is that person?
+c やまださんは 銀行員[ぎんこういん]です＿＿。 | か / は / も / の | Is Mr Yamada a bank employee?
+c たなかさんは 先生[せんせい]ですか。…はい、＿＿。 | そうです / そうじゃありません / 先生[せんせい]じゃありません / そうですか | Is Mr Tanaka a teacher? …Yes, he is.
+o あの 人[ひと]は / だれ / ですか。 | Who is that person?
+
+@ N も | "Also" / "too"
+= も replaces は (or が) when the same thing is true of a second topic: "X is also…". In the negative it means "not… either".
+e わたしも 学生[がくせい]です。 | I am a student too.
+c アナさんは ブラジル人[じん]です。マリアさん＿＿ ブラジル人[じん]です。 | も / は / の / か | Ana is Brazilian. Maria is Brazilian too.
+c わたしは 先生[せんせい]じゃありません。トムさん＿＿ 先生[せんせい]じゃありません。 | も / は / が / を | I am not a teacher. Tom is not a teacher either.
+o すずきさん / も / 会社員[かいしゃいん]です。 | Ms Suzuki is an office worker too.
+
+@ N1 の N2 (belonging to a group) | "N2 of / at N1"
+= の links two nouns; the first describes the second. Here it shows which company, school or group someone belongs to: さくら大学[だいがく]の 学生[がくせい] "a student at Sakura University".
+e わたしは ABCの 社員[しゃいん]です。 | I am an employee of ABC.
+c トムさんは さくら大学[だいがく]＿＿ 学生[がくせい]です。 | の / は / も / か | Tom is a student at Sakura University.
+o アナさんは / みどり病院[びょういん]の / 医者[いしゃ]です。 | Ana is a doctor at Midori Hospital.
+
+@ なんさい / おいくつ・～さん | Asking age; name suffix
+= なんさい asks "how old"; おいくつ is the politer form. ～さん goes after other people's names, never your own.
+e トムさんは なんさいですか。…２５さいです。 | How old is Tom? …He is 25.
+c （about yourself）わたしは ＿＿です。 | ペレイラ / ペレイラさん / ペレイラさま / ペレイラくんさん | I am Pereira.
+c 失礼[しつれい]ですが、＿＿ですか。 | おいくつ / なに / どこ / だれ | Excuse me, but how old are you?
+
+L 2
+@ これ / それ / あれ | "This", "that", "that over there" (standing alone)
+= これ is near the speaker, それ near the listener, あれ far from both. They are used on their own, without a noun after them.
+e これは 本[ほん]です。 | This is a book.
+e それは なんですか。 | What is that (near you)?
+c （the thing is far from both of you）＿＿は 時計[とけい]ですか。 | あれ / これ / それ / あの | Is that over there a clock?
+c （holding the pen yourself）＿＿は ペンです。 | これ / それ / あれ / この | This is a pen.
+o それは / わたしの / かさです。 | That is my umbrella.
+
+@ この N / その N / あの N | "This N", "that N"
+= この, その and あの must be followed by a noun. Use これ/それ/あれ alone, この/その/あの + noun.
+e この 本[ほん]は わたしのです。 | This book is mine.
+c ＿＿ かばんは だれのですか。 | その / それ / それの / そ | Whose is that bag?
+c あれは 車[くるま]です。＿＿ 車[くるま]は 日本[にほん]のです。 | あの / あれ / あれの / あそこ | That over there is a car. That car is Japanese.
+o この / かぎは / わたしのです。 | This key is mine.
+
+@ そうです / そうじゃありません | Agreeing and disagreeing with a noun statement
+= For a question ending in noun + ですか, you can answer はい、そうです "yes, that's right" or いいえ、そうじゃありません "no, it isn't".
+e それは 辞書[じしょ]ですか。…はい、そうです。 | Is that a dictionary? …Yes, it is.
+c これは テレホンカードですか。…いいえ、＿＿。 | そうじゃありません / そうです / ありません / いいえです | Is this a phone card? …No, it isn't.
+o いいえ、 / そうじゃ / ありません。 | No, it isn't.
+
+@ S1 か、S2 か | Either-or questions
+= Two questions joined, each ending in か, ask "is it A or B?". Answer by naming one; don't use はい or いいえ.
+e これは「1」ですか、「7」ですか。…「7」です。 | Is this a 1 or a 7? …It's a 7.
+c それは ボールペンですか、シャープペンシルですか。…＿＿。 | ボールペンです / はい、ボールペンです / いいえ、そうです / はい、そうです | Is that a ballpoint pen or a mechanical pencil? …It's a ballpoint pen.
+o それは / 英語[えいご]の 本[ほん]ですか、 / 日本語[にほんご]の 本[ほん]ですか。 | Is that an English book or a Japanese book?
+
+@ N1 の N2 (topic, owner) / の for a noun | "A book about…", "mine"
+= N1 の N2 can say what N2 is about (コンピューターの 本[ほん] "a book about computers") or who owns it (わたしの 本[ほん] "my book"). When the thing is clear, N2 can be dropped: わたしのです "it's mine".
+e これは 車[くるま]の 雑誌[ざっし]です。 | This is a magazine about cars.
+e あの かさは トムさんのです。 | That umbrella is Tom's.
+c この 手帳[てちょう]は だれ＿＿ですか。 | の / は / も / か | Whose is this notebook?
+c これは わたしの かばんです。→ この かばんは ＿＿です。 | わたしの / わたし / わたしは / わたしも | This is my bag. → This bag is mine.
+o あれは / 日本語[にほんご]の / 本[ほん]です。 | That is a Japanese(-language) book.
+
+L 3
+@ ここ / そこ / あそこ / どこ | Places: here, there, over there, where
+= Like これ/それ/あれ, but for places. The polite versions are こちら, そちら, あちら, どちら.
+e トイレは あそこです。 | The toilet is over there.
+c すみません、エレベーターは ＿＿ですか。 | どこ / なに / だれ / いつ | Excuse me, where is the lift?
+c （the place is right where you are standing）受付[うけつけ]は ＿＿です。 | ここ / そこ / あそこ / どこ | Reception is here.
+o 会議室[かいぎしつ]は / どちら / ですか。 | Where is the meeting room? (polite)
+
+@ N は 場所[ばしょ] です | Saying where something or someone is
+= To say where something is, put the place where a noun would go before です: 電話[でんわ]は 2階[かい]です "The phone is on the second floor".
+e 食堂[しょくどう]は 地下[ちか]です。 | The canteen is in the basement.
+c たなかさんは ＿＿です。 | 事務所[じむしょ] / 事務所[じむしょ]に / 事務所[じむしょ]を / 事務所[じむしょ]の | Mr Tanaka is in the office.
+o 電話[でんわ]は / ２階[かい] / です。 | The phone is on the second floor.
+
+@ どこの N / N1 の N2 (origin, maker) | "Where is it from?"
+= どこの N asks which country or company something comes from. Answer with 国[くに]や会社[かいしゃ] + の: イタリアの ワイン "Italian wine".
+e これは どこの ワインですか。…フランスの ワインです。 | Where is this wine from? …It's French wine.
+c それは ＿＿ 時計[とけい]ですか。…スイスの 時計[とけい]です。 | どこの / どこ / どれ / なんの | Where is that watch from? …It's a Swiss watch.
+o これは / 日本[にほん]の / 車[くるま]です。 | This is a Japanese car.
+
+@ いくら | Asking prices
+= いくら asks "how much (money)". Numbers + えん give the answer.
+e この かばんは いくらですか。…３，８００えんです。 | How much is this bag? …It's 3,800 yen.
+c すみません、この ネクタイは ＿＿ですか。 | いくら / いくつ / なに / どこ | Excuse me, how much is this tie?
+o その 靴[くつ]は / いくら / ですか。 | How much are those shoes?
+
+L 4
+@ 今[いま] ～時[じ]～分[ふん]です | Telling the time
+= 時[じ] counts hours and 分[ふん]/ぷん minutes. Watch the irregular ones: 4時[よじ], 7時[しちじ], 9時[くじ]; 1分[いっぷん], 3分[さんぷん], 10分[じゅっぷん].
+e 今[いま] ４時[よじ]１０分[じゅっぷん]です。 | It's 4:10 now.
+c ＿＿ですか。…９時[くじ]です。 | 今[いま] なん時[じ] / 今[いま] いくら / 今[いま] いつ / 今[いま] どこ | What time is it now? …It's nine.
+t 今[いま]、＿＿時[じ]です。（4） | よ | It's four o'clock now.
+c ２時[にじ]＿＿です。（2:30） | 半[はん] / 分[ふん] / 時[じ] / ごろ | It's half past two.
+
+@ V ます / ません / ました / ませんでした | Polite verb forms: present, negative, past
+= Polite verbs end in ます (habit or future), ません (negative), ました (past) and ませんでした (past negative).
+e 毎朝[まいあさ] ６時[ろくじ]に 起[お]きます。 | I get up at six every morning.
+e きのう 勉強[べんきょう]しませんでした。 | I didn't study yesterday.
+t きのう ９時[くじ]まで 働[はたら]き＿＿。（past of 働[はたら]きます） | ました | Yesterday I worked until nine.
+t あした 働[はたら]き＿＿。（negative） | ません | I won't work tomorrow.
+t おととい 勉強[べんきょう]し＿＿。（past negative） | ませんでした | I didn't study the day before yesterday.
+o わたしは / 毎晩[まいばん] / 勉強[べんきょう]します。 | I study every evening.
+
+@ N(time) に V | Doing something at a time
+= に marks a specific time: ６時[ろくじ]に, 日曜日[にちようび]に. Relative times such as 毎朝[まいあさ], きのう, あした and 今[いま] take no に.
+e 日曜日[にちようび]に 休[やす]みます。 | I rest on Sunday.
+c ７時[しちじ]＿＿ 起[お]きます。 | に / で / を / は | I get up at seven.
+c ＿＿ 勉強[べんきょう]します。 | 毎晩[まいばん] / 毎晩[まいばん]に / 毎晩[まいばん]で / 毎晩[まいばん]を | I study every evening.
+o わたしは / 11時[じゅういちじ]に / 寝[ね]ます。 | I go to bed at eleven.
+
+@ N1 から N2 まで | From… to / until…
+= から marks a starting point and まで an end point, in time or place. Each can be used on its own, and you can put です straight after them.
+e 銀行[ぎんこう]は ９時[くじ]から ３時[さんじ]までです。 | The bank is open from nine to three.
+c 昼休[ひるやす]みは １２時[じゅうにじ]＿＿ １時[いちじ]までです。 | から / まで / に / で | Lunch break is from twelve until one.
+c きのう 夜[よる] １０時[じゅうじ]＿＿ 働[はたら]きました。 | まで / から / を / が | Yesterday I worked until ten at night.
+o デパートは / 10時[じゅうじ]から / ８時[はちじ]までです。 | The department store is open from ten to eight.
+
+@ N1 と N2 / ～ね | "And" between nouns; seeking agreement
+= と joins nouns: "A and B". ね at the end of a sentence asks the listener to agree or shows you share a feeling.
+e 休[やす]みは 土曜日[どようび]と 日曜日[にちようび]です。 | My days off are Saturday and Sunday.
+e 毎晩[まいばん] １２時[じゅうにじ]まで 勉強[べんきょう]します。…大変[たいへん]ですね。 | I study until midnight every night. …That's hard, isn't it.
+c 図書館[としょかん]の 休[やす]みは 月曜日[げつようび]＿＿ 木曜日[もくようび]です。 | と / や / も / の | The library is closed on Mondays and Thursdays.
+c きのう ４時間[よじかん]しか 寝[ね]ませんでした。…それは 大変[たいへん]です＿＿。 | ね / か / よ / の | I only slept four hours yesterday. …That's tough.
+
+L 5
+@ 場所[ばしょ]へ 行[い]きます / 来[き]ます / 帰[かえ]ります | Going, coming, returning to a place
+= へ (read "e") marks the direction of movement. に can be used the same way with these verbs.
+e あした 京都[きょうと]へ 行[い]きます。 | I'll go to Kyoto tomorrow.
+c 先月[せんげつ] 日本[にほん]＿＿ 来[き]ました。 | へ / を / で / が | I came to Japan last month.
+c きのう 何時[なんじ]に うち＿＿ 帰[かえ]りましたか。 | へ / で / を / は | What time did you go home yesterday?
+o 来週[らいしゅう] / 大阪[おおさか]へ / 行[い]きます。 | I'll go to Osaka next week.
+
+@ どこ［へ］も 行[い]きません | Going nowhere
+= A question word + も + a negative verb means "nothing / nobody / nowhere": どこへも行[い]きません "I go nowhere", なにも食[た]べません "I eat nothing".
+e 日曜日[にちようび]は どこ［へ］も 行[い]きませんでした。 | I didn't go anywhere on Sunday.
+c きのう どこ＿＿ 行[い]きませんでした。 | も / か / で / を | I didn't go anywhere yesterday.
+c 今朝[けさ] なに＿＿ 食[た]べませんでした。 | も / を / が / か | I didn't eat anything this morning.
+
+@ N(vehicle) で 行[い]きます | Means of transport
+= で marks the means: 電車[でんしゃ]で "by train", タクシーで "by taxi". Walking is 歩[ある]いて, with no で.
+e 毎日[まいにち] 地下鉄[ちかてつ]で 会社[かいしゃ]へ 行[い]きます。 | I go to the office by underground every day.
+c 自転車[じてんしゃ]＿＿ 学校[がっこう]へ 来[き]ます。 | で / に / を / と | I come to school by bicycle.
+c うちから 駅[えき]まで ＿＿ 行[い]きます。 | 歩[ある]いて / 歩[ある]いてで / 足[あし]で / 歩[ある]きで | I walk from home to the station.
+o 飛行機[ひこうき]で / ポルトガルへ / 帰[かえ]ります。 | I'm going back to Portugal by plane.
+
+@ N(person) と V / いつ | Doing things with someone; asking when
+= と after a person means "together with". いつ asks "when" and takes no に.
+e 友達[ともだち]と 東京[とうきょう]へ 行[い]きました。 | I went to Tokyo with a friend.
+e いつ 日本[にほん]へ 来[き]ましたか。 | When did you come to Japan?
+c 家族[かぞく]＿＿ 日本[にほん]へ 来[き]ました。 | と / で / に / へ | I came to Japan with my family.
+c ＿＿ 東京[とうきょう]へ 行[い]きますか。…来週[らいしゅう]です。 | いつ / いつに / なん時[じ]で / どこ | When are you going to Tokyo? …Next week.
+o 一人[ひとり]で / うちへ / 帰[かえ]りました。 | I went home alone.
+
+@ ～よ | Telling the listener something new
+= よ at the end of a sentence stresses information the listener doesn't know yet, or gives your view firmly.
+e この 電車[でんしゃ]は 甲子園[こうしえん]へ 行[い]きますか。…いいえ、行[い]きませんよ。次[つぎ]の 普通[ふつう]ですよ。 | Does this train go to Koshien? …No, it doesn't. It's the next local train.
+c （telling a friend something they don't know）この バスは 駅[えき]へ 行[い]きません＿＿。 | よ / か / ね / の | This bus doesn't go to the station, you know.
+c （you are asking, not telling）あの 店[みせ]は 何時[なんじ]までです＿＿。 | か / よ / ね / も | Until what time is that shop open?
+
+L 6
+@ N を V（他動詞[たどうし]） | The object of a verb
+= を (read "o") marks the direct object: the thing you eat, drink, read, buy and so on.
+e 毎朝[まいあさ] パンを 食[た]べます。 | I eat bread every morning.
+c ジュース＿＿ 飲[の]みます。 | を / に / で / が | I drink juice.
+c 何[なに]＿＿ 買[か]いましたか。 | を / で / に / が | What did you buy?
+o わたしは / 新聞[しんぶん]を / 読[よ]みます。 | I read the newspaper.
+
+@ N を します / 何[なに]を しますか | "Do" + noun
+= します turns many nouns into actions: サッカーを します, 宿題[しゅくだい]を します, パーティーを します. 何[なに]を しますか asks "what will you do?".
+e 日曜日[にちようび]に テニスを します。 | I'll play tennis on Sunday.
+c あした 何[なに]＿＿ しますか。 | を / が / に / で | What will you do tomorrow?
+o 友達[ともだち]と / サッカーを / します。 | I play football with friends.
+
+@ なん と なに | Two readings of 何[なん/なに]
+= 何 is read なん before d-, t- and n- sounds and before counters (なんですか, なんの, なん時[じ]); otherwise usually なに (なにを, なにが).
+e それは 何[なん]ですか。/ 何[なに]を 飲[の]みますか。 | What is that? / What will you drink?
+c 「何の 本[ほん]ですか」— here 何 is read ＿＿. | なん / なに / なぜ / いつ | What is the book about?
+c 「何を 食[た]べますか」— here 何 is read ＿＿. | なに / なん / なぜ / いつ | What will you eat?
+
+@ N(place) で V | Where an action happens
+= で marks the place where an action takes place: 駅[えき]で 新聞[しんぶん]を 買[か]います "I buy a paper at the station". Compare へ/に, which mark a destination.
+e 図書館[としょかん]で 勉強[べんきょう]します。 | I study at the library.
+c デパート＿＿ 靴[くつ]を 買[か]いました。 | で / に / へ / を | I bought shoes at the department store.
+c きのう どこ＿＿ 昼[ひる]ごはんを 食[た]べましたか。 | で / へ / を / に | Where did you have lunch yesterday?
+o 公園[こうえん]で / 写真[しゃしん]を / 撮[と]りました。 | I took photos in the park.
+
+@ V ませんか / V ましょう | Inviting and proposing
+= Vませんか ("won't you…?") is a polite invitation. Vましょう ("let's…") proposes doing something together, or accepts an invitation.
+e いっしょに 京都[きょうと]へ 行[い]きませんか。…ええ、いいですね。 | Would you like to go to Kyoto together? …Yes, sounds good.
+e ちょっと 休[やす]みましょう。 | Let's take a short break.
+t 日曜日[にちようび]に いっしょに 映画[えいが]を 見[み]＿＿。（invite） | ませんか | Would you like to see a film together on Sunday?
+t ええ、見[み]＿＿。（accept: "let's"） | ましょう | Yes, let's.
+o いっしょに / コーヒーを / 飲[の]みませんか。 | Would you like to have a coffee together?
+
+L 7
+@ N(tool/means) で V | Doing something with a tool or in a language
+= で also marks the tool or method: はしで 食[た]べます "eat with chopsticks", 日本語[にほんご]で 書[か]きます "write in Japanese".
+e はさみで 紙[かみ]を 切[き]ります。 | I cut paper with scissors.
+c 日本語[にほんご]＿＿ レポートを 書[か]きました。 | で / を / に / と | I wrote the report in Japanese.
+c 「Thank you」は 日本語[にほんご]＿＿ 何[なん]ですか。 | で / に / は / の | What is "Thank you" in Japanese?
+o パソコンで / 映画[えいが]を / 見[み]ます。 | I watch films on my computer.
+
+@ N(person) に あげます | Giving to someone
+= あげます means "give". The receiver is marked with に. Other verbs of giving or sending work the same way: 貸[か]します, 教[おし]えます, 送[おく]ります, 電話[でんわ]を かけます.
+e 母[はは]に 花[はな]を あげました。 | I gave my mother flowers.
+c わたしは マリアさん＿＿ 本[ほん]を 貸[か]しました。 | に / を / で / から | I lent Maria a book.
+c 来週[らいしゅう]、国[くに]の 家族[かぞく]に 写真[しゃしん]を ＿＿。 | 送[おく]ります / もらいます / 借[か]ります / 習[なら]います | Next week I'll send photos to my family back home.
+o わたしは / 父[ちち]に / ネクタイを あげました。 | I gave my father a tie.
+
+@ N(person) に もらいます | Receiving from someone
+= もらいます means "receive". The giver is marked with に (or から). 借[か]ります and 習[なら]います follow the same pattern.
+e わたしは 友達[ともだち]に チョコレートを もらいました。 | I got chocolate from a friend.
+c わたしは たなかさん＿＿ 日本語[にほんご]を 習[なら]います。 | に / を / で / へ | I learn Japanese from Ms Tanaka.
+c わたしは 兄[あに]に 時計[とけい]を ＿＿。 | もらいました / あげました / 貸[か]しました / 教[おし]えました | I received a watch from my older brother.
+o わたしは / 図書館[としょかん]から / 本[ほん]を 借[か]りました。 | I borrowed a book from the library.
+
+@ もう V ました / まだです | "Already" and "not yet"
+= もう Vました says something has already happened. The answer for "not yet" is いいえ、まだです.
+e もう 昼[ひる]ごはんを 食[た]べましたか。…いいえ、まだです。 | Have you had lunch yet? …No, not yet.
+c もう 荷物[にもつ]を 送[おく]りましたか。…いいえ、＿＿。 | まだです / もうです / まだ送[おく]りました / もう送[おく]りません | Have you sent the parcel yet? …No, not yet.
+o もう / 宿題[しゅくだい]を / しましたか。 | Have you done your homework yet?
+
+L 8
+@ い-adjectives and な-adjectives before です | Describing with adjectives
+= Adjectives come in two groups. い-adjectives end in い (高[たか]い, おもしろい). な-adjectives (きれい, 静[しず]か) take な only before a noun. Both can come straight before です.
+e この 町[まち]は 静[しず]かです。 | This town is quiet.
+e 富士山[ふじさん]は 高[たか]いです。 | Mount Fuji is high.
+c この 部屋[へや]は ＿＿です。（quiet） | 静[しず]か / 静[しず]かな / 静[しず]かい / 静[しず]かの | This room is quiet.
+o この / 本[ほん]は / おもしろいです。 | This book is interesting.
+
+@ Negative of adjectives | Saying something is not…
+= い-adjectives: drop い and add くないです (高[たか]い → 高[たか]くないです). いい is irregular: よくないです. な-adjectives: じゃありません (静[しず]かじゃありません).
+e この 料理[りょうり]は 辛[から]くないです。 | This dish is not spicy.
+t この カメラは 高[たか]＿＿。（negative of 高[たか]いです） | くないです / くありません | This camera is not expensive.
+t 今日[きょう]は 天気[てんき]が ＿＿。（negative of いいです） | よくないです / よくありません | The weather is not good today.
+t あの 公園[こうえん]は ＿＿。（negative of きれいです） | きれいじゃありません / きれいではありません | That park is not pretty.
+
+@ Adjective + N | Adjectives before nouns
+= い-adjectives go straight before a noun: 高[たか]い 山[やま]. な-adjectives take な: 静[しず]かな 町[まち].
+e 京都[きょうと]は 古[ふる]い 町[まち]です。 | Kyoto is an old city.
+c わたしの 町[まち]は ＿＿ 町[まち]です。 | にぎやかな / にぎやか / にぎやかの / にぎやかい | My town is a lively town.
+c これは ＿＿ 本[ほん]です。 | おもしろい / おもしろいな / おもしろな / おもしろの | This is an interesting book.
+o 東京[とうきょう]は / にぎやかな / 町[まち]です。 | Tokyo is a lively city.
+
+@ とても / あまり | "Very" and "not very"
+= とても goes with positive sentences. あまり goes only with negatives: あまり 寒[さむ]くないです "it's not very cold".
+e この 部屋[へや]は とても 静[しず]かです。 | This room is very quiet.
+c きょうは ＿＿ 寒[さむ]くないです。 | あまり / とても / たくさん / よく | It's not very cold today.
+c この 料理[りょうり]は ＿＿ おいしいです。 | とても / あまり / ぜんぜん / まだ | This dish is very tasty.
+
+@ N は どうですか / どんな N / S1 が、S2 | Asking for impressions; "but"
+= N は どうですか asks how something was or is. どんな N asks "what kind of N". が between two sentences means "but".
+e 日本[にほん]の 生活[せいかつ]は どうですか。…楽[たの]しいです。 | How is life in Japan? …It's fun.
+e 日本[にほん]の 食[た]べ物[もの]は おいしいですが、高[たか]いです。 | Japanese food is tasty but expensive.
+c 奈良[なら]は ＿＿ 町[まち]ですか。…古[ふる]い 町[まち]です。 | どんな / どう / どれ / どの | What kind of town is Nara? …It's an old town.
+c 仕事[しごと]は 大変[たいへん]です＿＿、おもしろいです。 | が / と / も / か | My work is hard, but interesting.
+o 日本語[にほんご]の / 勉強[べんきょう]は / どうですか。 | How is your Japanese study going?
+
+L 9
+@ N が あります / わかります | Having; understanding
+= With あります (have) and わかります (understand) the thing is marked with が, not を.
+e わたしは 車[くるま]が あります。 | I have a car.
+e 漢字[かんじ]が 少[すこ]し わかります。 | I understand a few kanji.
+c わたしは 日本語[にほんご]＿＿ わかります。 | が / を / に / で | I understand Japanese.
+c きょうは 時間[じかん]＿＿ ありません。 | が / を / で / に | I don't have time today.
+o わたしは / お金[かね]が / あまり ありません。 | I don't have much money.
+
+@ 好[す]き / きらい / 上手[じょうず] / 下手[へた] | Likes, dislikes, skill
+= These な-adjectives also mark their object with が: 音楽[おんがく]が 好[す]きです "I like music", 料理[りょうり]が 上手[じょうず]です "is good at cooking".
+e わたしは ダンスが 好[す]きです。 | I like dancing.
+c たなかさんは 歌[うた]＿＿ 上手[じょうず]です。 | が / を / は / に | Ms Tanaka is good at singing.
+c トムさんは 魚[さかな]＿＿ きらいです。 | が / を / で / へ | Tom doesn't like fish.
+o わたしは / 料理[りょうり]が / 下手[へた]です。 | I'm bad at cooking.
+
+@ よく / だいたい / 少[すこ]し / ぜんぜん | How much / how well
+= These adverbs say how much or how well: よく わかります "understand well", ぜんぜん わかりません "don't understand at all". ぜんぜん and あまり need a negative verb.
+e 英語[えいご]が よく わかります。 | I understand English well.
+c 韓国語[かんこくご]は ＿＿ わかりません。 | ぜんぜん / よく / たくさん / だいたい | I don't understand Korean at all.
+c お金[かね]が ＿＿ あります。 | たくさん / ぜんぜん / あまり / ぜんぶ | I have a lot of money.
+
+@ S1 から、S2 / どうして | Giving reasons
+= から after a sentence gives the reason for what follows: "because S1, S2". どうして asks "why"; answer with ～から.
+e 時間[じかん]が ありませんから、新聞[しんぶん]を 読[よ]みません。 | I don't read the paper because I have no time.
+e どうして 早[はや]く 帰[かえ]りますか。…子[こ]どもの 誕生日[たんじょうび]ですから。 | Why are you going home early? …Because it's my child's birthday.
+c ＿＿ 会社[かいしゃ]を 休[やす]みましたか。…頭[あたま]が 痛[いた]かったですから。 | どうして / どこ / いつ / どんな | Why did you take the day off? …Because I had a headache.
+c 用事[ようじ]が あります＿＿、早[はや]く 帰[かえ]ります。 | から / が / と / まで | I have something to do, so I'm going home early.
+o 寒[さむ]いですから、 / 窓[まど]を / 閉[し]めます。 | It's cold, so I'll close the window.
+
+L 10
+@ N が あります / います | There is (things / living beings)
+= あります is for things and plants; います is for people and animals. The thing that exists is marked with が.
+e あそこに 猫[ねこ]が います。 | There's a cat over there.
+c 公園[こうえん]に 子[こ]どもが ＿＿。 | います / あります / です / いきます | There are children in the park.
+c 机[つくえ]の 上[うえ]に 本[ほん]が ＿＿。 | あります / います / です / おきます | There is a book on the desk.
+
+@ 場所[ばしょ]に N が あります | What is in a place
+= Start with the place + に to say what is there: 駅[えき]の 前[まえ]に 銀行[ぎんこう]が あります "There is a bank in front of the station".
+e わたしの 部屋[へや]に テレビが あります。 | There's a TV in my room.
+c 庭[にわ]＿＿ 木[き]が あります。 | に / で / を / は | There is a tree in the garden.
+o 駅[えき]の 近[ちか]くに / スーパーが / あります。 | There is a supermarket near the station.
+
+@ N は 場所[ばしょ]に あります | Where a known thing is
+= When the thing is already the topic, mark it with は and put the place second: 銀行[ぎんこう]は 駅[えき]の 前[まえ]に あります "The bank is in front of the station". This can be shortened to 場所[ばしょ]です.
+e 母[はは]は 台所[だいどころ]に います。 | My mother is in the kitchen.
+c かぎ＿＿ かばんの 中[なか]に あります。 | は / が / を / で | The key is in the bag.
+c トイレは どこに ありますか。…あそこ＿＿。 | です / にです / へです / をです | Where is the toilet? …It's over there.
+o 田中[たなか]さんは / 会議室[かいぎしつ]に / います。 | Mr Tanaka is in the meeting room.
+
+@ N1 の 上[うえ]・下[した]・前[まえ]・後[うし]ろ・中[なか]・となり… | Position words
+= Position words are nouns, linked with の: 箱[はこ]の 中[なか] "inside the box", 駅[えき]の となり "next to the station".
+e 本[ほん]は テーブルの 下[した]に あります。 | The book is under the table.
+c 猫[ねこ]は いすの ＿＿に います。（under） | 下[した] / 上[うえ] / 中[なか] / 前[まえ] | The cat is under the chair.
+c 銀行[ぎんこう]は 郵便局[ゆうびんきょく]の ＿＿に あります。（next to） | となり / 中[なか] / 上[うえ] / 外[そと] | The bank is next to the post office.
+o 駅[えき]の / 前[まえ]に / 花屋[はなや]が あります。 | There's a florist in front of the station.
+
+@ N1 や N2［など］ | Listing examples
+= や lists a few examples out of more ("A, B and so on"); と lists everything. など can be added at the end.
+e 箱[はこ]の 中[なか]に 手紙[てがみ]や 写真[しゃしん]が あります。 | In the box there are letters, photos and so on.
+c （there are other things too）冷蔵庫[れいぞうこ]の 中[なか]に 卵[たまご]＿＿ 牛乳[ぎゅうにゅう]などが あります。 | や / と / も / か | In the fridge there are eggs, milk and other things.
+c （exactly these two, nothing else）かばんの 中[なか]に 本[ほん]＿＿ ノートが あります。 | と / や / など / か | In the bag there are a book and a notebook.

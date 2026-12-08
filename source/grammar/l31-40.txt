@@ -1,0 +1,272 @@
+L 31
+@ Volitional form | The plain "let's" form
+= Group I: change the i-sound before ます to an o-sound + う (行[い]き→行[こ]う, 飲[の]み→飲[の]もう). Group II: drop ます, add よう (食[た]べよう). Group III: しよう, 来[こ]よう. It is the plain version of ましょう.
+e ちょっと 休[やす]もう。 | Let's take a little break.
+t 行[い]きます → ＿＿（volitional） | いこう / 行[い]こう | volitional of 行[い]きます
+t 食[た]べます → ＿＿（volitional） | たべよう / 食[た]べよう | volitional of 食[た]べます
+t 待[ま]ちます → ＿＿（volitional） | まとう / 待[ま]とう | volitional of 待[ま]ちます
+t 来[き]ます → ＿＿（volitional） | こよう / 来[こ]よう | volitional of 来[き]ます
+
+@ V(volitional) と 思[おも]って います | Plans you have in mind
+= Volitional + と 思[おも]って います tells someone your intention: "I'm thinking of…". と 思[おも]います is a decision made just now.
+e 週末[しゅうまつ]は 海[うみ]へ 行[い]こうと 思[おも]って います。 | I'm thinking of going to the sea this weekend.
+t 来年[らいねん] 日本[にほん]で ＿＿と 思[おも]って います。（働[はたら]きます） | はたらこう / 働[はたら]こう | I'm thinking of working in Japan next year.
+o 新[あたら]しい パソコンを / 買[か]おうと / 思[おも]って います。 | I'm thinking of buying a new computer.
+
+@ V る / V ない つもりです | Intending to
+= Dictionary form + つもりです states a firm intention; ない + つもりです a firm intention not to.
+e 夏休[なつやす]みは 国[くに]へ 帰[かえ]る つもりです。 | I intend to go home for the summer holidays.
+t あしたから たばこを ＿＿つもりです。（吸[す]います → not） | すわない / 吸[す]わない | I intend not to smoke from tomorrow.
+c 結婚[けっこん]しても 仕事[しごと]を ＿＿ つもりです。 | 続[つづ]ける / 続[つづ]けて / 続[つづ]けよう / 続[つづ]けます | I intend to keep working even after I marry.
+
+@ V る / N の 予定[よてい]です | Scheduled plans
+= 予定[よてい]です describes an arranged plan: 7月[しちがつ]の 終[お]わりに ドイツへ 出張[しゅっちょう]する 予定[よてい]です.
+e 会議[かいぎ]は 3時[さんじ]に 終[お]わる 予定[よてい]です。 | The meeting is scheduled to finish at three.
+c 旅行[りょこう]は 1週間[いっしゅうかん]＿＿ 予定[よてい]です。 | の / を / で / な | The trip is planned for one week.
+t 来月[らいげつ] 大阪[おおさか]へ ＿＿予定[よてい]です。（引[ひ]っ越[こ]します） | ひっこす / 引[ひ]っ越[こ]す | I'm due to move to Osaka next month.
+
+@ まだ V て いません | Haven't done yet
+= まだ + て いません means "haven't done it yet" (and still might).
+e 銀行[ぎんこう]は まだ 開[あ]いて いません。 | The bank isn't open yet.
+c レポートは もう 書[か]きましたか。…いいえ、まだ ＿＿。 | 書[か]いて いません / 書[か]きませんでした / 書[か]きません / 書[か]かないです | Have you written the report yet? …No, not yet.
+t 映画[えいが]は まだ ＿＿いません。（始[はじ]まります） | はじまって / 始[はじ]まって | The film hasn't started yet.
+
+L 32
+@ V た / V ない ほうが いいです | Giving advice
+= た-form + ほうが いいです "you'd better…"; ない-form + ほうが いいです "you'd better not…".
+e 毎日[まいにち] 運動[うんどう]した ほうが いいです。 | You should exercise every day.
+e 熱[ねつ]が ある ときは、お風呂[ふろ]に 入[はい]らない ほうが いいです。 | When you have a fever, it's better not to take a bath.
+t 早[はや]く 病院[びょういん]へ ＿＿ほうが いいですよ。（行[い]きます） | いった / 行[い]った | You'd better go to the hospital soon.
+t 夜[よる] 遅[おそ]く 甘[あま]い 物[もの]を ＿＿ほうが いいです。（食[た]べます → not） | たべない / 食[た]べない | Better not to eat sweet things late at night.
+
+@ 普通形[ふつうけい] でしょう | Probably
+= Plain form + でしょう expresses a guess, "probably". After nouns and な-adjectives, drop だ. It is common in weather forecasts.
+e あしたは 晴[は]れるでしょう。 | It will probably be sunny tomorrow.
+c 北[きた]の 地方[ちほう]は 雪[ゆき]＿＿。 | でしょう / だでしょう / なでしょう / のでしょう | There will probably be snow in the north.
+t 試験[しけん]は ＿＿でしょう。（難[むずか]しい） | むずかしい / 難[むずか]しい | The exam will probably be hard.
+
+@ 普通形[ふつうけい] かも しれません | Maybe
+= Plain form + かも しれません means "might / maybe". It is less certain than でしょう. After nouns and な-adjectives, drop だ.
+e 約束[やくそく]の 時間[じかん]に 間[ま]に合[あ]わないかも しれません。 | I might not make it in time.
+c あしたは ＿＿かも しれません。 | 雨[あめ] / 雨[あめ]だ / 雨[あめ]な / 雨[あめ]の | It might rain tomorrow.
+t 田中[たなか]さんは 会議[かいぎ]を ＿＿かも しれません。（忘[わす]れました, plain） | わすれた / 忘[わす]れた | Mr Tanaka may have forgotten the meeting.
+o 午後[ごご]は / 忙[いそが]しいかも / しれません。 | I might be busy in the afternoon.
+
+@ V ましょう (resolve) / 何[なに]か 心配[しんぱい]な こと | Determination; "something…"
+= ましょう can also express firm resolve, as in slogans. 何[なに]か + な-adjective + こと means "something …": 何[なに]か 心配[しんぱい]な こと "something worrying".
+e エネルギーを 大切[たいせつ]に しましょう。 | Let's use energy wisely.
+c 何[なに]か ＿＿ ことが ありますか。 | 心配[しんぱい]な / 心配[しんぱい] / 心配[しんぱい]の / 心配[しんぱい]だ | Is there something you're worried about?
+c 何[なに]か ＿＿ ことが ありましたか。 | おもしろい / おもしろいな / おもしろの / おもしろく | Did something interesting happen?
+
+L 33
+@ Imperative and prohibitive forms | Commands
+= Imperative: Group I changes the i-sound to an e-sound (行[い]け, 急[いそ]げ); Group II adds ろ (食[た]べろ); Group III: しろ, 来[こ]い. Prohibitive: dictionary form + な (行[い]くな "don't go"). Used by men among close friends, in emergencies, on signs, by coaches or fans.
+e 急[いそ]げ！ | Hurry up!
+e 押[お]すな！ | Don't push!
+t 逃[に]げます → ＿＿（imperative） | にげろ / 逃[に]げろ | imperative of 逃[に]げます
+t 頑張[がんば]ります → ＿＿（imperative） | がんばれ / 頑張[がんば]れ | imperative of 頑張[がんば]ります
+t 来[き]ます → ＿＿（imperative） | こい / 来[こ]い | imperative of 来[き]ます
+t 入[はい]ります → ＿＿（prohibitive） | はいるな / 入[はい]るな | prohibitive of 入[はい]ります
+
+@ X は Y と いう 意味[いみ]です / ～と 読[よ]みます・書[か]いて あります | Signs and meanings
+= X は Y と いう 意味[いみ]です explains what a sign or word means. ～と 読[よ]みます gives a reading; ～と 書[か]いて あります reports what is written.
+e 「立入禁止[たちいりきんし]」は 入[はい]るな と いう 意味[いみ]です。 | "Tachiiri kinshi" means "Keep out".
+c あの 漢字[かんじ]は 何[なん]と 読[よ]むんですか。…「出口[でぐち]」＿＿ 読[よ]みます。 | と / を / に / で | How do you read that kanji? …It's read "deguchi".
+c この 紙[かみ]に 何[なん]と ＿＿か。…「使用中[しようちゅう]」と 書[か]いて あります。 | 書[か]いて あります / 書[か]いて います / 書[か]きます / 書[か]いて おきます | What's written on this paper? …It says "in use".
+
+@ 「S」／普通形[ふつうけい] と 言[い]って いました / 伝[つた]えて いただけませんか | Passing on messages
+= To pass on what someone said, use と 言[い]って いました. To ask someone to pass a message on: ～と 伝[つた]えて いただけませんか.
+e 田中[たなか]さんは あした 休[やす]むと 言[い]って いました。 | Mr Tanaka said he'd be off tomorrow.
+t 部長[ぶちょう]は 会議[かいぎ]に 少[すこ]し 遅[おく]れると ＿＿。（言[い]います, passing on） | いっていました / 言[い]って いました / 言[い]っていました | The department head said he'd be a bit late for the meeting.
+o すみませんが、 / 会議[かいぎ]は 3時[さんじ]からだと / 伝[つた]えて いただけませんか。 | Excuse me, could you tell him the meeting starts at three?
+
+L 34
+@ V た / N の とおりに | Exactly as…
+= た-form or dictionary form + とおりに, or N の とおりに, means doing something in the same way as shown or said: 先生[せんせい]が 言[い]った とおりに "just as the teacher said".
+e わたしが やる とおりに、やって ください。 | Please do it the way I do it.
+t 説明書[せつめいしょ]の ＿＿に 組[く]み立[た]てて ください。 | とおり | Please assemble it according to the instructions.
+c 今[いま] 聞[き]いた ＿＿、書[か]いて ください。 | とおりに / とおりで / のとおりに / とおりの | Please write down exactly what you just heard.
+
+@ V た / N の あとで | After…
+= た-form + あとで, or N の あとで, means "after". The order of events matters more than with てから.
+e 仕事[しごと]の あとで、飲[の]みに 行[い]きませんか。 | Shall we go for a drink after work?
+t 映画[えいが]を ＿＿あとで、食事[しょくじ]を しました。（見[み]ます） | みた / 見[み]た | After the film, we had a meal.
+c 授業[じゅぎょう]＿＿ あとで、先生[せんせい]に 質問[しつもん]しました。 | の / が / を / に | After the class I asked the teacher a question.
+
+@ V1 て / V1 ないで V2 | In what state you do something
+= V1 て V2 says how V2 is done ("with V1"). V1 ないで V2 means "without V1": 傘[かさ]を 持[も]たないで 出[で]かけました "went out without an umbrella".
+e しょうゆを つけて 食[た]べます。 | You eat it dipped in soy sauce.
+e 朝[あさ]ごはんを 食[た]べないで 会社[かいしゃ]へ 行[い]きました。 | I went to work without eating breakfast.
+t 砂糖[さとう]を ＿＿コーヒーを 飲[の]みます。（入[い]れます → without） | いれないで / 入[い]れないで | I drink coffee without sugar.
+c 地図[ちず]を ＿＿ 行[い]きましたから、迷[まよ]いませんでした。 | 持[も]って / 持[も]たないで / 持[も]って いて / 持[も]つ | I took a map, so I didn't get lost.
+
+@ V1 ないで V2 (instead) | Doing V2 instead of V1
+= ないで can also mean "instead of": 日曜日[にちようび]は どこも 行[い]かないで、うちで 休[やす]みます "I'll rest at home instead of going out".
+e エレベーターに 乗[の]らないで、階段[かいだん]を 使[つか]います。 | I take the stairs instead of the lift.
+t 今晩[こんばん]は 外[そと]で ＿＿、うちで 作[つく]ります。（食[た]べます → instead of） | たべないで / 食[た]べないで | Tonight I'll cook at home instead of eating out.
+c 電車[でんしゃ]に ＿＿、歩[ある]いて 帰[かえ]りました。 | 乗[の]らないで / 乗[の]らなくて / 乗[の]らなければ / 乗[の]っても | I walked home instead of taking the train.
+
+L 35
+@ Conditional ば-form | Making the ば-form
+= Verbs: change the final u-sound to e + ば (行[い]く→行[い]けば, 食[た]べる→食[た]べれば, する→すれば, 来[く]る→来[く]れば). い-adjectives: い→ければ (安[やす]ければ; いい→よければ). Negative: ない→なければ.
+e 安[やす]ければ、買[か]います。 | If it's cheap, I'll buy it.
+t 行[い]く → ＿＿ | いけば / 行[い]けば | ば-form of 行[い]く
+t 見[み]る → ＿＿ | みれば / 見[み]れば | ば-form of 見[み]る
+t いい → ＿＿ | よければ | ば-form of いい
+t 来[こ]ない → ＿＿ | こなければ / 来[こ]なければ | ば-form of 来[こ]ない
+
+@ ～ば、～ | If… (the condition you need)
+= ば states the condition needed for a result: ボタンを 押[お]せば、窓[まど]が 開[あ]きます. When the subjects are the same, the second part usually can't be a wish or request with an action verb.
+e 説明書[せつめいしょ]を 読[よ]めば、使[つか]い方[かた]が わかります。 | If you read the manual, you'll understand how to use it.
+t 天気[てんき]が ＿＿、島[しま]が 見[み]えます。（いい → ば） | よければ | If the weather is good, you can see the island.
+t 急[いそ]が ＿＿、間[ま]に合[あ]いませんよ。（negative + ば） | なければ | If you don't hurry, you won't make it.
+
+@ N なら、～ | "If it's N…" / topic suggestion
+= なら picks up a topic someone just raised and gives advice or information about it: 温泉[おんせん]なら、箱根[はこね]が いいですよ "If it's hot springs you want, Hakone is good".
+e パソコンを 買[か]いたいんですが…。…パソコンなら、秋葉原[あきはばら]が いいですよ。 | I want to buy a computer… …For computers, Akihabara is good.
+c 京都[きょうと]で お寺[てら]を 見[み]たいです。…お寺[てら]＿＿、金閣寺[きんかくじ]が いいですよ。 | なら / なれば / なると / なって | I want to see temples in Kyoto. …For temples, Kinkakuji is good.
+c 日本語[にほんご]の 辞書[じしょ]が 欲[ほ]しいんですが。…辞書[じしょ]＿＿、この 店[みせ]に たくさん ありますよ。 | なら / なれば / ならないと / なくて | I'd like a Japanese dictionary. …For dictionaries, this shop has lots.
+
+@ 疑問詞[ぎもんし] V ば いいですか / ～ば～ほど | Asking what to do; "the more… the more"
+= Question word + ば いいですか asks for advice, like たら いいですか. Repeating a word as ～ば～ほど means "the more…, the more…".
+e どう すれば いいですか。 | What should I do?
+e 練習[れんしゅう]すれば するほど、上手[じょうず]に なります。 | The more you practise, the better you get.
+c 図書館[としょかん]の カードは どこで ＿＿ いいですか。 | 作[つく]れば / 作[つく]る / 作[つく]って / 作[つく]れ | Where should I get a library card made?
+c 野菜[やさい]は 新[あたら]しければ ＿＿ おいしいです。 | 新[あたら]しいほど / 新[あたら]しくほど / 新[あたら]しければほど / 新[あたら]しいばかり | The fresher the vegetables, the tastier they are.
+
+L 36
+@ V1 る / V1 ない ように、V2 | So that…
+= Dictionary form (often potential) or ない-form + ように gives the aim: 速[はや]く 泳[およ]げるように、毎日[まいにち] 練習[れんしゅう]して います "I practise every day so I can swim fast".
+e 忘[わす]れないように、メモして ください。 | Please make a note so you don't forget.
+t 後[うし]ろの 人[ひと]にも ＿＿ように、大[おお]きい 字[じ]で 書[か]きます。（見[み]えます） | みえる / 見[み]える | I write in large letters so the people at the back can see.
+t 風邪[かぜ]を ＿＿ように、セーターを 着[き]ます。（引[ひ]きます → not） | ひかない / 引[ひ]かない | I'll wear a sweater so I don't catch a cold.
+
+@ V る / V ない ように なります | A gradual change in ability or habit
+= Dictionary form (usually potential) + ように なります says you have become able to do something; ～なく なりました says you no longer do it.
+e 日本語[にほんご]が 話[はな]せるように なりました。 | I've become able to speak Japanese.
+t 毎日[まいにち] 練習[れんしゅう]して、やっと ＿＿ように なりました。（泳[およ]げます, plain） | およげる / 泳[およ]げる | After practising every day, I finally learned to swim.
+c 年[とし]を とって、小[ちい]さい 字[じ]が ＿＿ なりました。 | 見[み]えなく / 見[み]えないように / 見[み]えないで / 見[み]えなくて | As I got older, I stopped being able to see small print.
+
+@ V る / V ない ように します | Making an effort to
+= Dictionary form or ない-form + ように します means trying to make a habit of something, or making sure to do it. ように して ください makes a polite request.
+e 毎日[まいにち] 野菜[やさい]を 食[た]べるように して います。 | I make a point of eating vegetables every day.
+t 遅[おく]れ＿＿ように して ください。（negative） | ない | Please make sure you're not late.
+o なるべく / エレベーターを 使[つか]わないように / して います。 | I try not to use the lift as much as possible.
+
+@ 早[はや]い → 早[はや]く (adverbs) | Adjectives as adverbs
+= い-adjectives become adverbs with く (早[はや]く 起[お]きる), な-adjectives with に (静[しず]かに 歩[ある]く).
+e もっと きれいに 書[か]いて ください。 | Please write more neatly.
+c もう 少[すこ]し ＿＿ 話[はな]して ください。 | ゆっくり / ゆっくりな / ゆっくりに / ゆっくりく | Please speak a little more slowly.
+t 図書館[としょかん]では ＿＿して ください。（静[しず]か → adverb） | しずかに / 静[しず]かに | Please be quiet in the library.
+
+L 37
+@ Passive verbs | Making the passive form
+= Group I: change the i-sound before ます to an a-sound + れます (書[か]き→書[か]かれます, 言[い]い→言[い]われます). Group II: られます (見[み]られます). Group III: されます, 来[こ]られます.
+e 先生[せんせい]に 褒[ほ]められました。 | I was praised by the teacher.
+t 呼[よ]びます → ＿＿（passive） | よばれます / 呼[よ]ばれます | passive of 呼[よ]びます
+t 叱[しか]ります → ＿＿（passive） | しかられます / 叱[しか]られます | passive of 叱[しか]ります
+t 頼[たの]みます → ＿＿（passive） | たのまれます / 頼[たの]まれます | passive of 頼[たの]みます
+t します → ＿＿（passive） | されます | passive of します
+
+@ N1 は N2 に (passive) | Something was done to you
+= The person affected is the topic; the person who acts takes に: わたしは 先生[せんせい]に 褒[ほ]められました.
+e わたしは 部長[ぶちょう]に 仕事[しごと]を 頼[たの]まれました。 | I was given a task by the department head.
+c わたしは 母[はは]＿＿ 叱[しか]られました。 | に / を / が / で | I was scolded by my mother.
+t わたしは 知[し]らない 人[ひと]に 道[みち]を ＿＿。（聞[き]きます, passive past） | きかれました / 聞[き]かれました | A stranger asked me for directions.
+
+@ N1 は N2 に N3 を (passive) | Something of yours was affected
+= When someone does something to your belongings or body, you are the topic and the thing stays with を: わたしは 弟[おとうと]に パソコンを 壊[こわ]されました. This often shows annoyance.
+e わたしは 電車[でんしゃ]で 足[あし]を 踏[ふ]まれました。 | Someone stepped on my foot on the train.
+c わたしは 犬[いぬ]に 手[て]＿＿ かまれました。 | を / が / に / で | I was bitten on the hand by a dog.
+t わたしは 泥棒[どろぼう]に 財布[さいふ]を ＿＿。（取[と]ります, passive past） | とられました / 取[と]られました | I had my wallet stolen by a thief.
+
+@ N が / は (passive) — things and events | Impersonal passive; によって
+= When who does it doesn't matter, the thing or event is the subject: オリンピックは 4年[よねん]に 1回[いっかい] 開[ひら]かれます. For creators (works, inventions, discoveries) use によって.
+e この 寺[てら]は 8世紀[はっせいき]に 建[た]てられました。 | This temple was built in the 8th century.
+e 『源氏物語[げんじものがたり]』は 紫式部[むらさきしきぶ]によって 書[か]かれました。 | The Tale of Genji was written by Murasaki Shikibu.
+t この 歌[うた]は 世界中[せかいじゅう]で ＿＿います。（歌[うた]います, passive） | うたわれて / 歌[うた]われて | This song is sung all over the world.
+c 電話[でんわ]は ベル＿＿ 発明[はつめい]されました。 | によって / に / から / で | The telephone was invented by Bell.
+
+@ N から / N で つくります | Made from / made of
+= Materials that are changed in the process take から (米[こめ]から お酒[さけ]を 造[つく]ります). Materials you can still see take で (木[き]で 机[つくえ]を 作[つく]ります).
+e ビールは 麦[むぎ]から 造[つく]られます。 | Beer is made from barley.
+c この 机[つくえ]は 木[き]＿＿ 作[つく]られて います。 | で / から / を / に | This desk is made of wood.
+c ワインは ぶどう＿＿ 造[つく]られます。 | から / で / に / を | Wine is made from grapes.
+
+L 38
+@ V る の は adj です | Turning a verb into a noun with の
+= Plain form + の turns a clause into a noun. With adjectives describing the activity: 写真[しゃしん]を 撮[と]るのは 楽[たの]しいです "Taking photos is fun".
+e 一人[ひとり]で 旅行[りょこう]するのは おもしろいです。 | Travelling alone is interesting.
+t 毎朝[まいあさ] 早[はや]く ＿＿のは 大変[たいへん]です。（起[お]きます） | おきる / 起[お]きる | Getting up early every morning is hard.
+o 外国語[がいこくご]を / 勉強[べんきょう]するのは / 楽[たの]しいです。 | Studying foreign languages is fun.
+
+@ V る の が 好[す]き / 上手[じょうず] / 早[はや]い | Likes and skills with verbs
+= With 好[す]き, きらい, 上手[じょうず], 下手[へた], 早[はや]い, 遅[おそ]い, use plain form + のが.
+e わたしは 踊[おど]るのが 好[す]きです。 | I like dancing.
+c 父[ちち]は 料理[りょうり]を 作[つく]る＿＿ 上手[じょうず]です。 | のが / のは / のを / ことを | My father is good at cooking.
+t わたしは 歩[ある]くのが ＿＿です。（遅[おそ]い） | おそい / 遅[おそ]い | I'm a slow walker.
+
+@ V る の を 忘[わす]れました / 知[し]って いますか | Forgetting to; knowing that
+= Plain form + のを 忘[わす]れました means "forgot to…". 普通形[ふつうけい] + のを 知[し]って いますか asks "do you know that…?".
+e 牛乳[ぎゅうにゅう]を 買[か]うのを 忘[わす]れました。 | I forgot to buy milk.
+e 田中[たなか]さんが 結婚[けっこん]したのを 知[し]って いますか。 | Do you know that Mr Tanaka got married?
+c 窓[まど]を 閉[し]める＿＿ 忘[わす]れました。 | のを / のが / のは / のに | I forgot to close the window.
+t 薬[くすり]を ＿＿のを 忘[わす]れないで ください。（飲[の]みます） | のむ / 飲[の]む | Don't forget to take your medicine.
+
+@ V た の は N です | Highlighting the important part
+= Plain form + のは X です puts X in focus: わたしが 生[う]まれたのは リスボンです "It's Lisbon where I was born".
+e 初[はじ]めて 日本[にほん]へ 来[き]たのは 10年前[じゅうねんまえ]です。 | It was ten years ago that I first came to Japan.
+c 父[ちち]が 生[う]まれた＿＿ ポルトです。 | のは / のが / のを / ので | It's Porto where my father was born.
+o いちばん 楽[たの]しかったのは / 京都[きょうと]の / お祭[まつ]りです。 | What I enjoyed most was the festival in Kyoto.
+
+L 39
+@ V て / V なくて / adj くて / N で, ～ (cause → feeling) | Cause and its effect
+= The て-form can give a cause that leads to a feeling or a state you can't control (びっくりしました, 困[こま]りました, 安心[あんしん]しました, できません).
+e ニュースを 聞[き]いて、びっくりしました。 | I was surprised to hear the news.
+e 言葉[ことば]が わからなくて、困[こま]りました。 | I didn't understand the language, so I was stuck.
+t 家族[かぞく]に ＿＿、寂[さび]しいです。（会[あ]えます → not） | あえなくて / 会[あ]えなくて | I miss my family because I can't see them.
+t この 問題[もんだい]は ＿＿、わかりません。（複雑[ふくざつ]） | ふくざつで / 複雑[ふくざつ]で | This problem is too complicated to understand.
+c 試験[しけん]に ＿＿、うれしいです。 | 合格[ごうかく]して / 合格[ごうかく]しても / 合格[ごうかく]したら / 合格[ごうかく]しなければ | I'm happy I passed the exam.
+
+@ N で (cause) | Because of an event
+= Nouns for natural events or incidents (地震[じしん], 事故[じこ], 病気[びょうき]) + で can give the cause.
+e 地震[じしん]で ビルが 倒[たお]れました。 | Buildings fell down in the earthquake.
+c 事故[じこ]＿＿ 電車[でんしゃ]が 止[と]まりました。 | で / に / を / から | The trains stopped because of an accident.
+c 台風[たいふう]＿＿ 木[き]が 倒[たお]れました。 | で / を / が / へ | Trees came down in the typhoon.
+
+@ 普通形[ふつうけい] ので、～ | "Since…" (soft reason)
+= ので gives a reason more softly and objectively than から, so it suits polite excuses and requests. After nouns and な-adjectives, use なので.
+e 用事[ようじ]が あるので、お先[さき]に 失礼[しつれい]します。 | I have something to take care of, so I'll leave first.
+c 熱[ねつ]が ある＿＿、きょうは 早[はや]く 帰[かえ]っても いいですか。 | ので / のに / のは / のを | I have a fever, so may I go home early today?
+t あしたは 休[やす]み＿＿ので、ゆっくり 寝[ね]ます。 | な | Tomorrow's a holiday, so I'll sleep in.
+
+@ 途中[とちゅう]で | On the way
+= V る / N の 途中[とちゅう]で means "on the way / in the middle of".
+e 会社[かいしゃ]へ 来[く]る 途中[とちゅう]で 事故[じこ]を 見[み]ました。 | I saw an accident on my way to the office.
+c 映画[えいが]の ＿＿で 寝[ね]て しまいました。 | 途中[とちゅう] / 中[なか] / あいだ / まえ | I fell asleep in the middle of the film.
+t 駅[えき]へ ＿＿途中[とちゅう]で、友達[ともだち]に 会[あ]いました。（行[い]きます） | いく / 行[い]く | I met a friend on the way to the station.
+
+L 40
+@ 疑問詞[ぎもんし] 普通形[ふつうけい] か、～ | Embedded questions with a question word
+= Put a question with a question word inside a sentence: question word + plain form + か. After nouns and な-adjectives, drop だ.
+e 会議[かいぎ]が 何時[なんじ]に 終[お]わるか、わかりません。 | I don't know what time the meeting will end.
+t 誕生日[たんじょうび]の プレゼントは 何[なに]が ＿＿か、考[かんが]えて います。（いい） | いい | I'm thinking about what would be good for a birthday present.
+o 駅[えき]まで / どのくらい かかるか、 / 調[しら]べて ください。 | Please find out how long it takes to the station.
+
+@ 普通形[ふつうけい] か どうか、～ | Whether or not
+= For a yes/no question inside a sentence, use plain form + か どうか.
+e 間違[まちが]いが ないか どうか、もう 一度[いちど] 確[たし]かめて ください。 | Please check once more whether there are any mistakes.
+t あした 雨[あめ]が 降[ふ]る＿＿、わかりません。 | かどうか | I don't know whether it'll rain tomorrow.
+c 田中[たなか]さんが パーティーに 来[く]る＿＿ 聞[き]いて ください。 | か どうか / か なにか / と / ので | Please ask whether Mr Tanaka is coming to the party.
+
+@ V て みます | Try doing
+= て-form + みます means "do something and see how it is".
+e この 靴[くつ]を はいて みても いいですか。 | May I try these shoes on?
+t 新[あたら]しい ラーメン屋[や]へ ＿＿みませんか。（行[い]きます） | いって / 行[い]って | Shall we try the new ramen place?
+c おいしいか どうか、ちょっと 食[た]べて ＿＿。 | みます / おきます / しまいます / あります | I'll taste it and see if it's good.
+
+@ い-adj → さ | Adjectives as nouns of degree
+= Replace い with さ to make a noun of degree: 長[なが]い→長[なが]さ, 高[たか]い→高[たか]さ, 重[おも]い→重[おも]さ.
+e 富士山[ふじさん]の 高[たか]さは どのくらいですか。 | How high is Mount Fuji?
+t この 橋[はし]の ＿＿は 300メートルです。（長[なが]い → noun） | ながさ / 長[なが]さ | This bridge is 300 metres long.
+c 荷物[にもつ]の ＿＿を 量[はか]って ください。 | 重[おも]さ / 重[おも]い / 重[おも]く / 重[おも]くて | Please weigh the luggage.

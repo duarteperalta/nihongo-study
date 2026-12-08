@@ -1,0 +1,233 @@
+L 41
+@ いただきます / くださいます / やります | Giving and receiving, politely
+= With people above you, もらいます becomes いただきます and くれます becomes くださいます. When giving to someone below you (younger family, animals, plants), あげます can be やります.
+e わたしは 部長[ぶちょう]に お土産[みやげ]を いただきました。 | I received a souvenir from the department head.
+e 先生[せんせい]が わたしに 本[ほん]を くださいました。 | The teacher gave me a book.
+c 社長[しゃちょう]の 奥[おく]さんが わたしに お菓子[かし]を ＿＿。 | くださいました / いただきました / やりました / あげました | The company president's wife gave me some sweets.
+c わたしは 毎朝[まいあさ] 花[はな]に 水[みず]を ＿＿。 | やります / くださいます / いただきます / くれます | I water the flowers every morning.
+
+@ V て いただきます / くださいます / やります | Favours, politely
+= The same verbs after a て-form describe favours: 先生[せんせい]に 説明[せつめい]して いただきました "the teacher explained it for me", 部長[ぶちょう]が 送[おく]って くださいました.
+e わたしは 先生[せんせい]に 作文[さくぶん]を 直[なお]して いただきました。 | The teacher corrected my composition for me.
+c 部長[ぶちょう]が 駅[えき]まで 車[くるま]で 送[おく]って ＿＿。 | くださいました / いただきました / やりました / もらいました | The department head drove me to the station.
+c わたしは 息子[むすこ]に 本[ほん]を 読[よ]んで ＿＿。 | やりました / くださいました / いただきました / くれました | I read a book to my son.
+
+@ V て くださいませんか | Very polite requests
+= て-form + くださいませんか is a polite request, a little softer than て ください.
+e すみませんが、写真[しゃしん]を 撮[と]って くださいませんか。 | Excuse me, would you take a photo for us?
+t 先生[せんせい]、この 言葉[ことば]の 意味[いみ]を ＿＿くださいませんか。（教[おし]えます） | おしえて / 教[おし]えて | Sir, would you tell me what this word means?
+c すみませんが、駅[えき]までの 道[みち]を 教[おし]えて ＿＿。 | くださいませんか / いただきませんか / やりませんか / くれましたか | Excuse me, would you tell me the way to the station?
+
+@ N に V (purpose of a gift) | As a gift for…
+= N に with giving verbs says what the gift is for: 結婚[けっこん]の お祝[いわ]いに 食器[しょっき]を あげました.
+e 誕生日[たんじょうび]の お祝[いわ]いに 時計[とけい]を もらいました。 | I got a watch as a birthday present.
+c 卒業[そつぎょう]の お祝[いわ]い＿＿ 万年筆[まんねんひつ]を いただきました。 | に / で / を / が | I received a fountain pen as a graduation gift.
+t 引[ひ]っ越[こ]しの お祝[いわ]い＿＿ 時計[とけい]を あげました。 | に | I gave a clock as a house-warming gift.
+
+L 42
+@ V る / N の ために、～ | In order to / for the sake of
+= Dictionary form + ために (with verbs of intention) or N の ために means "in order to / for". Compare ように, which goes with potential and non-volitional verbs.
+e 家[いえ]を 買[か]う ために、貯金[ちょきん]して います。 | I'm saving up to buy a house.
+e 家族[かぞく]の ために、働[はたら]いて います。 | I'm working for my family.
+t 自分[じぶん]の 店[みせ]を ＿＿ために、お金[かね]を ためて います。（持[も]ちます） | もつ / 持[も]つ | I'm saving money so I can have my own shop.
+c 健康[けんこう]＿＿ ために、毎朝[まいあさ] 走[はし]って います。 | の / が / に / を | I run every morning for my health.
+c 日本語[にほんご]が ＿＿ ように、毎日[まいにち] 勉強[べんきょう]して います。 | 話[はな]せる / 話[はな]す ために / 話[はな]して / 話[はな]そう | I study every day so I can speak Japanese.
+
+@ V る の に / N に 使[つか]います・いいです・かかります | Used for; it takes… to
+= Dictionary form + のに (or N に) with 使[つか]います, いいです, 便利[べんり]です, かかります says what something is used for or what it takes.
+e この はさみは 花[はな]を 切[き]るのに 使[つか]います。 | These scissors are used for cutting flowers.
+e この 家[いえ]を 建[た]てるのに 3年[さんねん] かかりました。 | It took three years to build this house.
+t この 鍋[なべ]は 料理[りょうり]を ＿＿のに 便利[べんり]です。（します） | する | This pot is handy for cooking.
+c この 辞書[じしょ]は 漢字[かんじ]を 調[しら]べる＿＿ いいです。 | のに / ために / ので / のは | This dictionary is good for looking up kanji.
+c 引[ひ]っ越[こ]し＿＿ 20万円[にじゅうまんえん] かかりました。 | に / で / を / が | The move cost 200,000 yen.
+
+@ 数量詞[すうりょうし] は / も | "At least" / "as many as"
+= After a number, は means "at least" and も means "as much as" (it's a lot): 少[すこ]なくとも 10万円[じゅうまんえん]は… / 2時間[にじかん]も 待[ま]ちました.
+e 駅[えき]で 1時間[いちじかん]も 待[ま]ちました。 | I waited at the station for a whole hour.
+c 東京[とうきょう]で 部屋[へや]を 借[か]りるには、10万円[じゅうまんえん]＿＿ 要[い]ります。（at least） | は / も / が / を | Renting a room in Tokyo costs at least 100,000 yen.
+c ビールを 10本[じゅっぽん]＿＿ 飲[の]んだんですか。（surprised: that many!） | も / は / が / に | You drank as many as ten beers?
+
+L 43
+@ V ます-stem そうです | Looks like it's about to…
+= ます-stem + そうです describes what looks likely to happen soon, judging by what you see: 雨[あめ]が 降[ふ]りそうです "it looks like rain".
+e 今[いま]にも 雨[あめ]が 降[ふ]りそうです。 | It looks like it'll rain any minute.
+t ボタンが ＿＿そうです。（取[と]れます） | とれ / 取[と]れ | That button looks like it's about to come off.
+c 荷物[にもつ]が 落[お]ち＿＿ですよ。 | そう / よう / らしい / みたい | Your bag looks like it's about to fall.
+
+@ い-adj・な-adj そうです | Looks…
+= For adjectives, drop い (or don't add な) and add そうです: おいしそうです "looks tasty", 元気[げんき]そうです "looks well". いい → よさそう; ない → なさそう.
+e この ケーキは おいしそうですね。 | This cake looks delicious.
+t あの 人[ひと]は ＿＿そうです。（親切[しんせつ]） | しんせつ / 親切[しんせつ] | That person looks kind.
+t この 映画[えいが]は ＿＿そうですね。（おもしろい） | おもしろ | This film looks interesting.
+c 天気[てんき]が ＿＿ですね。 | よさそう / いいそう / いそう / よいそうな | The weather looks good.
+
+@ V て きます | Go and come back
+= て-form + きます means going somewhere to do something and coming back: ちょっと たばこを 買[か]って きます.
+e ちょっと 切手[きって]を 買[か]って きます。 | I'll just pop out and buy some stamps.
+t ちょっと コンビニへ ＿＿きます。（行[い]きます） | いって / 行[い]って | I'm just going to the convenience store (and coming back).
+c ちょっと 銀行[ぎんこう]で お金[かね]を 下[お]ろして ＿＿。 | きます / いきます / います / みます | I'll just go and get some money out at the bank.
+
+@ V て くれませんか | Asking a friend for a favour
+= て-form + くれませんか is a polite but friendly request, used with people at your level or below.
+e ちょっと 手伝[てつだ]って くれませんか。 | Could you give me a hand?
+t この 荷物[にもつ]を ＿＿くれませんか。（持[も]ちます） | もって / 持[も]って | Could you hold this bag?
+c ちょっと 窓[まど]を 閉[し]めて ＿＿。 | くれませんか / くれますか ください / あげませんか / やりませんか | Could you close the window?
+
+L 44
+@ V ます-stem / adj すぎます | Too much
+= ます-stem or adjective stem (drop い, or no な) + すぎます means "too much / too…": 飲[の]みすぎました, 高[たか]すぎます, 静[しず]かすぎます.
+e ゆうべ お酒[さけ]を 飲[の]みすぎました。 | I drank too much last night.
+t この 靴[くつ]は ＿＿すぎます。（大[おお]きい） | おおき / 大[おお]き | These shoes are too big.
+t 昨日[きのう]は 仕事[しごと]を ＿＿すぎました。（します） | し | I worked too much yesterday.
+c この 問題[もんだい]は ＿＿すぎて、わかりません。 | 複雑[ふくざつ] / 複雑[ふくざつ]な / 複雑[ふくざつ]に / 複雑[ふくざつ]で | This problem is too complicated to understand.
+
+@ V ます-stem やすい / にくい | Easy / hard to do
+= ます-stem + やすい means easy to do; + にくい, hard to do. Both are い-adjectives.
+e この ペンは 書[か]きやすいです。 | This pen is easy to write with.
+t この 薬[くすり]は 苦[にが]くて、＿＿にくいです。（飲[の]みます） | のみ / 飲[の]み | This medicine is bitter and hard to swallow.
+c 先生[せんせい]の 説明[せつめい]は ＿＿ やすいです。 | わかり / わかる / わかって / わかった | The teacher's explanations are easy to understand.
+
+@ い-adj く / な-adj・N に します | Making something…
+= します (do/make) changes something on purpose: 部屋[へや]を きれいに します "tidy the room", 音[おと]を 小[ちい]さく します "turn the sound down". Compare なります, which is a change that happens.
+e 髪[かみ]を 短[みじか]く しました。 | I had my hair cut short.
+t ズボンを もう 少[すこ]し ＿＿して ください。（短[みじか]い） | みじかく / 短[みじか]く | Please make the trousers a bit shorter.
+c 部屋[へや]を ＿＿ して ください。 | 静[しず]かに / 静[しず]かく / 静[しず]かな / 静[しず]か | Please keep the room quiet.
+
+@ N に します | Deciding on, choosing
+= N に します means choosing or deciding something, e.g. when ordering: わたしは コーヒーに します.
+e 何[なに]に しますか。…天[てん]ぷらに します。 | What will you have? …I'll have the tempura.
+c 部屋[へや]は シングルと ツインと どちらに しますか。…ツイン＿＿ します。 | に / を / が / で | Single or twin room? …I'll take a twin.
+c 次[つぎ]の 会議[かいぎ]は 金曜日[きんようび]に ＿＿。 | しましょう / なりましょう / ありましょう / いましょう | Let's make the next meeting Friday.
+
+L 45
+@ V る / V ない / V た / adj / N の 場合[ばあい]は、～ | In the case of…
+= 場合[ばあい]は means "in the case of / if". It is used for hypothetical situations and is common in instructions and rules.
+e 会議[かいぎ]に 遅[おく]れる 場合[ばあい]は、連絡[れんらく]して ください。 | If you're going to be late for the meeting, please let us know.
+c 火事[かじ]＿＿ 場合[ばあい]は、119番[ひゃくじゅうきゅうばん]に 電話[でんわ]して ください。 | の / な / だ / が | In case of fire, call 119.
+t 領収書[りょうしゅうしょ]が ＿＿場合[ばあい]は、払[はら]い戻[もど]しが できません。（ありません, plain） | ない | Refunds are not possible without a receipt.
+c 体[からだ]の 調子[ちょうし]が ＿＿ 場合[ばあい]は、休[やす]んで ください。 | 悪[わる]い / 悪[わる]いの / 悪[わる]いな / 悪[わる]くて | If you're feeling unwell, please rest.
+
+@ 普通形[ふつうけい] のに、～ | Even though… (unexpected, disappointed)
+= のに links two facts where the result goes against what you'd expect, often with surprise or frustration. After nouns and な-adjectives, use なのに.
+e 約束[やくそく]を したのに、彼[かれ]は 来[き]ませんでした。 | Even though we'd arranged it, he didn't come.
+c 一生懸命[いっしょうけんめい] 勉強[べんきょう]した＿＿、試験[しけん]に 落[お]ちました。 | のに / ので / から / ために | I failed the exam even though I studied hard.
+t きょうは 日曜日[にちようび]＿＿のに、働[はたら]かなければ なりません。 | な | Even though it's Sunday, I have to work.
+o 春[はる]なのに、 / まだ / 寒[さむ]いです。 | It's spring, but it's still cold.
+
+L 46
+@ V る / V て いる / V た ところです | About to, in the middle of, just did
+= ところです marks a point in an action. Dictionary form: about to. て いる: in the middle of it. た-form: just finished.
+e これから 昼[ひる]ごはんを 食[た]べる ところです。 | I'm just about to have lunch.
+e 今[いま] 調[しら]べて いる ところです。 | I'm looking into it right now.
+e たった今[いま] 帰[かえ]った ところです。 | I've just this minute got back.
+c もう 会議[かいぎ]の 資料[しりょう]は できましたか。…今[いま] ＿＿ ところです。 | 作[つく]って いる / 作[つく]った / 作[つく]る / 作[つく]って いた | Are the meeting documents ready? …I'm making them now.
+c 今[いま]、電話[でんわ]しようと 思[おも]ったんですよ。…ちょうど 今[いま] 電話[でんわ]を ＿＿ ところでした。 | かける / かけた / かけて / かけない | I was just about to call you. …I was just about to call too.
+t たった今[いま] 空港[くうこう]に ＿＿ところです。（着[つ]きます, just did） | ついた / 着[つ]いた | I've just arrived at the airport.
+
+@ V た ばかりです | Only just (recently)
+= た-form + ばかりです says it hasn't been long since something happened, from the speaker's point of view. The time can be longer than with たところ.
+e 先月[せんげつ] 日本[にほん]に 来[き]た ばかりです。 | I only came to Japan last month.
+t この パソコンは 先週[せんしゅう] ＿＿ばかりなのに、もう 壊[こわ]れました。（買[か]います） | かった / 買[か]った | I only bought this computer last week, and it's already broken.
+c さっき 食[た]べた ＿＿ですから、まだ おなかが いっぱいです。 | ばかり / ところ / はず / そう | I've only just eaten, so I'm still full.
+
+@ 普通形[ふつうけい] はずです | Should be (expected)
+= Plain form + はずです says you're sure of something because of a reason: "it should be / must be". After nouns use の, after な-adjectives use な.
+e 田中[たなか]さんは きょう 来[く]る はずです。きのう そう 言[い]って いましたから。 | Mr Tanaka should be coming today. He said so yesterday.
+c 会議[かいぎ]は 3時[さんじ]に 終[お]わる＿＿です。 | はず / ばかり / ところ / ため | The meeting should end at three.
+t 鈴木[すずき]さんは 10年[じゅうねん] 日本[にほん]に いましたから、日本語[にほんご]が ＿＿はずです。（上手[じょうず]） | じょうずな / 上手[じょうず]な | Mr Suzuki was in Japan for ten years, so his Japanese must be good.
+c あしたは 休[やす]み＿＿ はずです。 | の / な / だ / が | Tomorrow should be a day off.
+
+L 47
+@ 普通形[ふつうけい] そうです (hearsay) | I hear that…
+= Plain form + そうです reports information you heard or read, with the source given by ～に よると. Don't confuse it with the stem + そうです "looks like".
+e 天気予報[てんきよほう]に よると、あしたは 雪[ゆき]が 降[ふ]る そうです。 | According to the forecast, it'll snow tomorrow.
+c ニュースに よると、きのう 大[おお]きい 地震[じしん]が ＿＿ そうです。 | あった / あり / ある な / あって | According to the news, there was a big earthquake yesterday.
+t 田中[たなか]さんの 話[はなし]では、新[あたら]しい 部長[ぶちょう]は とても ＿＿そうです。（厳[きび]しい） | きびしい / 厳[きび]しい | According to Mr Tanaka, the new department head is very strict.
+c 降[ふ]りそうです vs 降[ふ]るそうです — "I hear it will rain" is ＿＿。 | 雨[あめ]が 降[ふ]る そうです / 雨[あめ]が 降[ふ]り そうです / 雨[あめ]が 降[ふ]る ようです / 雨[あめ]が 降[ふ]った ばかりです | I hear it will rain.
+
+@ V る / adj / N の ようです | It seems that…
+= ようです is a guess based on what you see, hear or sense yourself: 外[そと]が にぎやかですね。…お祭[まつ]りが ある ようです. After nouns use の, after な-adjectives use な.
+e 人[ひと]が 大勢[おおぜい] 集[あつ]まって いますね。…事故[じこ]の ようですね。 | A lot of people have gathered. …Looks like an accident.
+c 電気[でんき]が 消[き]えて いますね。だれも いない＿＿です。 | よう / そう / はず / ところ | The lights are off. It seems nobody's in.
+c 鈴木[すずき]さんは 忙[いそが]しい＿＿ですね。 | よう / ような / ように / ようの | Ms Suzuki seems busy.
+t 隣[となり]の 部屋[へや]は ＿＿ようです。（留守[るす]） | るすの / 留守[るす]の | The next-door room seems to be empty.
+
+@ 声[こえ] / 音[おと] / におい / 味[あじ] が します | Sounds, smells and tastes
+= You can hear, smell or taste something: N が します. 変[へん]な 音[おと]が します "there's a strange noise".
+e 台所[だいどころ]から いい においが します。 | There's a nice smell coming from the kitchen.
+c この スープは しょうゆの 味[あじ]＿＿ します。 | が / を / に / で | This soup tastes of soy sauce.
+c 外[そと]で 子[こ]どもの 声[こえ]が ＿＿。 | します / あります / できます / います | I can hear children's voices outside.
+
+L 48
+@ Causative verbs | Making the causative form
+= Group I: change the i-sound before ます to an a-sound + せます (行[い]き→行[い]かせます, 言[い]い→言[い]わせます). Group II: させます (食[た]べさせます). Group III: させます, 来[こ]させます.
+e 息子[むすこ]を 塾[じゅく]に 行[い]かせます。 | I make / let my son go to cram school.
+t 読[よ]みます → ＿＿（causative） | よませます / 読[よ]ませます | causative of 読[よ]みます
+t 食[た]べます → ＿＿（causative） | たべさせます / 食[た]べさせます | causative of 食[た]べます
+t 来[き]ます → ＿＿（causative） | こさせます / 来[こ]させます | causative of 来[き]ます
+t 待[ま]ちます → ＿＿（causative） | またせます / 待[ま]たせます | causative of 待[ま]ちます
+
+@ N を / N に (causative) | Who is made to do it
+= With intransitive verbs (行[い]く, 立[た]つ), the person made to act takes を: 子[こ]どもを 遊[あそ]ばせます. With transitive verbs (the action has an object with を), the person takes に: 子[こ]どもに 野菜[やさい]を 食[た]べさせます.
+e 部長[ぶちょう]は 田中[たなか]さんを 大阪[おおさか]へ 出張[しゅっちょう]させました。 | The department head sent Mr Tanaka on a business trip to Osaka.
+e 母[はは]は わたしに 部屋[へや]を 掃除[そうじ]させました。 | My mother made me clean my room.
+c 先生[せんせい]は 学生[がくせい]＿＿ 作文[さくぶん]を 書[か]かせました。 | に / を / が / で | The teacher had the students write an essay.
+c 子[こ]ども＿＿ 公園[こうえん]で 遊[あそ]ばせます。 | を / に / が / で | I let the children play in the park.
+
+@ Making vs. letting | Two meanings of the causative
+= The causative can mean "make" someone do something (force) or "let" them do it (permission). Context decides. It is not used with people above you.
+e 娘[むすめ]が 留学[りゅうがく]したいと 言[い]ったので、留学[りゅうがく]させました。 | My daughter said she wanted to study abroad, so I let her.
+c 子[こ]どもが ゲームを したいと 言[い]ったので、1時間[いちじかん]だけ ＿＿。 | させました / されました / しました / して もらいました | My child wanted to play games, so I let him for just one hour.
+c 母[はは]は 毎日[まいにち] わたしに ピアノを 練習[れんしゅう]＿＿。（made me） | させました / されました / しました / させられました | My mother made me practise the piano every day.
+
+@ V(causative) て いただけませんか | Asking permission to do something yourself
+= Causative て-form + いただけませんか politely asks to be allowed to do something: 早[はや]く 帰[かえ]らせて いただけませんか "Could you let me go home early?".
+e すみません、ここに 車[くるま]を 止[と]めさせて いただけませんか。 | Excuse me, could I park my car here?
+t 熱[ねつ]が あるので、きょうは ＿＿いただけませんか。（休[やす]みます → causative て-form） | やすませて / 休[やす]ませて | I have a fever; could you let me take today off?
+o すみません、 / ちょっと 電話[でんわ]を 使[つか]わせて / いただけませんか。 | Excuse me, may I use the phone for a moment?
+
+L 49
+@ Honorific via the passive form | 尊敬語[そんけいご] (1)
+= The passive form also works as an honorific for actions of people you respect: 部長[ぶちょう]は もう 帰[かえ]られました "The department head has gone home".
+e 社長[しゃちょう]は 何時[なんじ]に 来[こ]られますか。 | What time will the president come?
+t 先生[せんせい]は 新[あたら]しい 本[ほん]を ＿＿。（書[か]きました → honorific passive） | かかれました / 書[か]かれました | The professor has written a new book.
+c 部長[ぶちょう]は もう ＿＿。（honorific of 帰[かえ]りました） | 帰[かえ]られました / 帰[かえ]させました / 帰[かえ]りませんでした / お帰[かえ]りしました | The department head has already gone home.
+
+@ お V ます-stem に なります | Honorific (2)
+= お + ます-stem + に なります is a standard, very polite honorific: 社長[しゃちょう]は もう お帰[かえ]りに なりました.
+e 先生[せんせい]は この 本[ほん]を お読[よ]みに なりましたか。 | Have you read this book, sir?
+t 部長[ぶちょう]は 何時[なんじ]に ＿＿に なりますか。（出[で]かけます） | おでかけ / お出[で]かけ | What time will the department head go out?
+c 社長[しゃちょう]は もう ＿＿ なりましたか。 | お帰[かえ]りに / お帰[かえ]って / 帰[かえ]りに / お帰[かえ]る | Has the president gone home yet?
+
+@ Special honorific verbs | いらっしゃいます, 召[め]し上[あ]がります…
+= Some verbs have their own honorific forms: いらっしゃいます (行[い]く・来[く]る・いる), 召[め]し上[あ]がります (食[た]べる・飲[の]む), おっしゃいます (言[い]う), ご覧[らん]に なります (見[み]る), なさいます (する), ご存[ぞん]じです (知[し]って いる).
+e 先生[せんせい]は 研究室[けんきゅうしつ]に いらっしゃいます。 | The professor is in the office.
+c どうぞ ケーキを ＿＿ ください。 | 召[め]し上[あ]がって / いただいて / 拝見[はいけん]して / 申[もう]して | Please help yourself to some cake.
+c 部長[ぶちょう]は 何[なん]と ＿＿か。 | おっしゃいました / 申[もう]しました / 言[い]われてしました / 参[まい]りました | What did the department head say?
+c 田中[たなか]先生[せんせい]を ＿＿か。 | ご存[ぞん]じです / 存[ぞん]じます / ご存[ぞん]じします / お知[し]りです | Do you know Professor Tanaka?
+
+@ お V ます-stem ください | Polite requests (honorific)
+= お + ます-stem + ください is a more respectful version of て ください: こちらで お待[ま]ちください. する-nouns take ご: ご利用[りよう]ください.
+e 少々[しょうしょう] お待[ま]ちください。 | Please wait a moment.
+t こちらに お名前[なまえ]を ＿＿ください。（書[か]きます） | おかき / お書[か]き | Please write your name here.
+c どうぞ ＿＿ ください。（使[つか]います） | お使[つか]い / ご使[つか]い / お使[つか]って / 使[つか]いに | Please use it.
+
+L 50
+@ お / ご V ます-stem します | Humble form (1)
+= To lower yourself when you do something for someone you respect: お + ます-stem + します (お持[も]ちします), or ご + する-noun + します (ご案内[あんない]します).
+e 荷物[にもつ]を お持[も]ちしましょうか。 | Shall I carry your bags?
+t 資料[しりょう]は あした ＿＿します。（送[おく]ります → humble） | おおくり / お送[おく]り | I'll send you the documents tomorrow.
+c 会議室[かいぎしつ]へ ＿＿ します。 | ご案内[あんない] / お案内[あんない] / ご案内[あんない]に / 案内[あんない]して | I'll show you to the meeting room.
+
+@ Special humble verbs | 参[まい]ります, 申[もう]します, いただきます…
+= Some verbs have their own humble forms for your own actions: 参[まい]ります (行[い]く・来[く]る), おります (いる), いただきます (食[た]べる・飲[の]む・もらう), 申[もう]します (言[い]う), 拝見[はいけん]します (見[み]る), いたします (する), 存[ぞん]じて おります (知[し]って いる), 伺[うかが]います (聞[き]く・訪[たず]ねる).
+e ポルトガルから 参[まい]りました ペレイラと 申[もう]します。 | My name is Pereira and I'm from Portugal.
+c わたしが 説明[せつめい]＿＿。 | いたします / なさいます / されます / おなりします | I will explain.
+c 写真[しゃしん]を ＿＿ても よろしいですか。 | 拝見[はいけん]し / ご覧[らん]になっ / 見[み]られ / お見[み]になっ | May I see the photos?
+c あした 3時[さんじ]に ＿＿。 | 伺[うかが]います / いらっしゃいます / お越[こ]しに なります / 来[こ]られます | I'll visit you tomorrow at three.
+
+@ 丁寧語[ていねいご] ございます / でございます / よろしい | Very polite neutral forms
+= In shops and formal settings, あります becomes ございます, です becomes でございます, and いい becomes よろしい.
+e お手洗[てあら]いは 2階[にかい]に ございます。 | The toilets are on the second floor.
+c こちらが お部屋[へや]＿＿。 | でございます / ございます / いらっしゃいます / おります | This is your room.
+c お飲[の]み物[もの]は 何[なに]が ＿＿ですか。 | よろしい / いい / ございます / なさい | What would you like to drink?

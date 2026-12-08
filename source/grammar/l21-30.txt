@@ -1,0 +1,264 @@
+L 21
+@ 普通形[ふつうけい] と 思[おも]います | Giving an opinion or a guess
+= Plain form + と 思[おも]います means "I think that…". With nouns and な-adjectives, keep だ before と. To ask someone's view: ～に ついて どう 思[おも]いますか.
+e あしたは 雨[あめ]が 降[ふ]ると 思[おも]います。 | I think it will rain tomorrow.
+e この 映画[えいが]は おもしろいと 思[おも]います。 | I think this film is interesting.
+t 田中[たなか]さんは もう 帰[かえ]った＿＿ 思[おも]います。 | と | I think Mr Tanaka has already gone home.
+c あの 人[ひと]は 先生[せんせい]＿＿と 思[おも]います。 | だ / です / の / な | I think that person is a teacher.
+o 日本[にほん]の 電車[でんしゃ]は / 便利[べんり]だと / 思[おも]います。 | I think Japanese trains are convenient.
+
+@ 「S」／普通形[ふつうけい] と 言[い]います | Quoting what someone says
+= Exact words go in 「」 + と 言[い]います. Reported speech uses the plain form + と 言[い]いました.
+e 寝[ね]る まえに 「おやすみなさい」と 言[い]います。 | Before going to bed you say "oyasuminasai".
+e 田中[たなか]さんは あした 休[やす]むと 言[い]いました。 | Mr Tanaka said he'd be off tomorrow.
+c 食[た]べる まえに 「いただきます」＿＿ 言[い]います。 | と / を / に / が | Before eating, you say "itadakimasu".
+t マリアさんは 来週[らいしゅう] 国[くに]へ ＿＿と 言[い]いました。（plain of 帰[かえ]ります） | かえる / 帰[かえ]る | Maria said she'd go back home next week.
+
+@ V・adj 普通形[ふつうけい] でしょう？ | Checking that the listener agrees
+= Plain form + でしょう？ with rising tone asks for confirmation: "…, right?". After nouns and な-adjectives, drop だ.
+e あしたの パーティーに 行[い]くでしょう？…ええ、行[い]きます。 | You're coming to tomorrow's party, right? …Yes, I am.
+c 北海道[ほっかいどう]は 寒[さむ]かった＿＿？ | でしょう / ですか / だでしょう / ました | Hokkaido was cold, wasn't it?
+c ポルトガル語[ご]は 簡単[かんたん]＿＿？…いいえ、難[むずか]しいですよ。 | でしょう / だでしょう / なでしょう / ですでしょう | Portuguese is easy, right? …No, it's hard.
+
+@ N1(place) で N2 が あります / N に ついて | Events; "about"
+= With an event (party, festival, meeting) あります means "takes place", and the place takes で, not に. ～に ついて means "about".
+e 東京[とうきょう]で 日本[にほん]と ブラジルの サッカーの 試合[しあい]が あります。 | There's a Japan v Brazil football match in Tokyo.
+c 来週[らいしゅう] 大阪[おおさか]＿＿ お祭[まつ]りが あります。 | で / に / を / へ | There's a festival in Osaka next week.
+c 日本[にほん]の 経済[けいざい]＿＿ 話[はな]しました。 | について / に / を ついて / で | We talked about the Japanese economy.
+
+L 22
+@ Noun-modifying clauses | Describing a noun with a verb clause
+= A whole clause in plain form can sit right before a noun to describe it, like an English relative clause but with no "who/that": きのう 見[み]た 映画[えいが] "the film I saw yesterday".
+e これは 京都[きょうと]で 撮[と]った 写真[しゃしん]です。 | This is a photo I took in Kyoto.
+e あそこで 本[ほん]を 読[よ]んで いる 人[ひと]は 田中[たなか]さんです。 | The person reading a book over there is Mr Tanaka.
+t これは 母[はは]が ＿＿ケーキです。（作[つく]りました, plain） | つくった / 作[つく]った | This is the cake my mother made.
+c 赤[あか]い 帽子[ぼうし]を ＿＿ 人[ひと]は だれですか。 | かぶって いる / かぶって います / かぶりますの / かぶりました | Who is the person wearing a red hat?
+o わたしが / 住[す]んで いる / 町[まち]は 静[しず]かです。 | The town where I live is quiet.
+
+@ が inside a modifying clause | The subject of the clause
+= Inside a noun-modifying clause the subject is marked with が, not は: 兄[あに]が 書[か]いた 本[ほん] "the book my brother wrote".
+e これは 友達[ともだち]が くれた 時計[とけい]です。 | This is a watch a friend gave me.
+c ミラノで 姉[あね]＿＿ 買[か]った かばんです。 | が / は / を / に | It's the bag my sister bought in Milan.
+o トムさんが / 生[う]まれた / 所[ところ]は 大阪[おおさか]です。 | The place where Tom was born is Osaka.
+
+@ V る 時間[じかん] / 約束[やくそく] / 用事[ようじ] | Time, appointment or errand to do something
+= A dictionary form before 時間[じかん], 約束[やくそく] or 用事[ようじ] describes what the time or plan is for: 朝[あさ]ごはんを 食[た]べる 時間[じかん]が ありません "I have no time to eat breakfast".
+e わたしは 新聞[しんぶん]を 読[よ]む 時間[じかん]が ありません。 | I have no time to read the paper.
+t 今晩[こんばん] 友達[ともだち]と 食事[しょくじ]を ＿＿約束[やくそく]が あります。（します） | する | I have plans to have dinner with a friend tonight.
+c 銀行[ぎんこう]へ ＿＿ 用事[ようじ]が あります。 | 行[い]く / 行[い]きます / 行[い]って / 行[い]った | I have an errand at the bank.
+
+L 23
+@ V る / V ない / adj / N の とき、～ | "When…"
+= とき ("when / at the time") takes the noun-modifying form: 行[い]く とき, 寒[さむ]い とき, 暇[ひま]な とき, 子[こ]どもの とき.
+e 図書館[としょかん]で 本[ほん]を 借[か]りる とき、カードが 要[い]ります。 | You need a card when you borrow books from the library.
+e 暇[ひま]な とき、何[なに]を しますか。 | What do you do when you're free?
+c ＿＿ とき、よく 公園[こうえん]で 遊[あそ]びました。 | 子[こ]どもの / 子[こ]ども / 子[こ]どもな / 子[こ]どもだ | When I was a child I often played in the park.
+c 道[みち]が ＿＿ とき、人[ひと]に 聞[き]きます。 | わからない / わからないの / わからないな / わかりません | When I don't know the way, I ask someone.
+t 体[からだ]の 調子[ちょうし]が ＿＿とき、早[はや]く 寝[ね]ます。（悪[わる]い） | わるい / 悪[わる]い | When I'm not feeling well, I go to bed early.
+
+@ V る とき vs V た とき | Before or after the action
+= With a dictionary form, the main action happens before the とき action is finished: 国[くに]へ 帰[かえ]る とき (on the way, before arriving). With a た-form, it happens after: 帰[かえ]った とき (once you are back).
+e 日本[にほん]へ 来[く]る とき、空港[くうこう]で カメラを 買[か]いました。 | When I was coming to Japan, I bought a camera at the airport (before I left).
+e 日本[にほん]へ 来[き]た とき、空港[くうこう]で カメラを 買[か]いました。 | When I came to Japan, I bought a camera at the airport (after I landed).
+c 寝[ね]る まえに 言[い]います。→「おやすみなさい」は ＿＿ とき 言[い]います。 | 寝[ね]る / 寝[ね]た / 寝[ね]て / 寝[ね]ない | You say "oyasuminasai" when you go to bed.
+c 朝[あさ] 起[お]きて すぐ 言[い]います。→「おはよう」は 朝[あさ] ＿＿ とき 言[い]います。 | 起[お]きた / 起[お]きる / 起[お]きない / 起[お]きて | You say "ohayō" after you get up.
+
+@ V る と、～ | When / if this, then that (always)
+= Dictionary form + と says the second thing follows naturally or automatically: a machine, directions, nature. It can't end in a request, a wish or an intention.
+e この ボタンを 押[お]すと、お釣[つ]りが 出[で]ます。 | When you press this button, the change comes out.
+e まっすぐ 行[い]くと、右[みぎ]に 銀行[ぎんこう]が あります。 | Go straight on and you'll see a bank on the right.
+t この つまみを 右[みぎ]へ ＿＿と、音[おと]が 大[おお]きく なります。（回[まわ]します） | まわす / 回[まわ]す | Turn this knob to the right and the sound gets louder.
+c 春[はる]に ＿＿、桜[さくら]が 咲[さ]きます。 | なると / なって / なったら ください / なりますと | When spring comes, the cherry trees bloom.
+o あの 角[かど]を / 左[ひだり]へ 曲[ま]がると、 / 郵便局[ゆうびんきょく]が あります。 | Turn left at that corner and there's a post office.
+
+@ N を (path) + motion verb | Moving through or along a place
+= を marks the place you move through, along or across: 道[みち]を 渡[わた]ります, 公園[こうえん]を 散歩[さんぽ]します, 交差点[こうさてん]を 右[みぎ]へ 曲[ま]がります.
+e 毎朝[まいあさ] 川[かわ]の そばを 散歩[さんぽ]します。 | Every morning I walk along the river.
+c 橋[はし]＿＿ 渡[わた]って、まっすぐ 行[い]って ください。 | を / に / で / へ | Cross the bridge and go straight on.
+c 次[つぎ]の 信号[しんごう]＿＿ 右[みぎ]へ 曲[ま]がって ください。 | を / で / に / が | Turn right at the next traffic light.
+
+L 24
+@ くれます | Someone gives to me
+= When someone gives something to you (or your family/group), use くれます, not あげます: 友達[ともだち]が わたしに 本[ほん]を くれました.
+e 妻[つま]は わたしに 花[はな]を くれました。 | My wife gave me flowers.
+c 佐藤[さとう]さんは わたしに クリスマスカードを ＿＿。 | くれました / あげました / もらいました / いただきました | Ms Sato gave me a Christmas card.
+c わたしは 佐藤[さとう]さんに クリスマスカードを ＿＿。 | あげました / くれました / くださいました / もらいました | I gave Ms Sato a Christmas card.
+
+@ V て あげます / もらいます / くれます | Doing favours
+= Giving verbs after a て-form describe favours: Vて あげます (I do it for someone), Vて もらいます (I get someone to do it), Vて くれます (someone does it for me).
+e わたしは 祖母[そぼ]に 手紙[てがみ]を 読[よ]んで あげました。 | I read the letter to my grandmother.
+e わたしは 友達[ともだち]に 引[ひ]っ越[こ]しを 手伝[てつだ]って もらいました。 | My friend helped me move.
+e 母[はは]は ケーキを 作[つく]って くれました。 | My mother made me a cake.
+c 道[みち]が わかりませんでしたから、駅員[えきいん]に 地図[ちず]を かいて ＿＿。 | もらいました / あげました / くれました / やりました | I didn't know the way, so I got a station attendant to draw me a map.
+c 田中[たなか]さんは わたしに 傘[かさ]を 貸[か]して ＿＿。 | くれました / あげました / もらいました / ください | Mr Tanaka lent me his umbrella.
+t わたしは 弟[おとうと]に 自転車[じてんしゃ]を 直[なお]して ＿＿。（I did it for him） | あげました | I fixed my younger brother's bike for him.
+
+@ N(person) が V | Who did it (new information)
+= When the doer is the new information, it is marked with が: すてきな シャツですね。…ええ、母[はは]が 買[か]って くれました.
+e おいしい ケーキですね。だれが 作[つく]りましたか。…マリアさんが 作[つく]って くれました。 | What a tasty cake. Who made it? …Maria made it for us.
+c その 写真[しゃしん]、だれ＿＿ 撮[と]りましたか。 | が / は / を / で | Who took that photo?
+c すてきな セーターですね。…ええ、祖母[そぼ]＿＿ 編[あ]んで くれました。 | が / は / を / に | What a lovely sweater. …Yes, my grandmother knitted it for me.
+
+L 25
+@ 普通形[ふつうけい]過去[かこ] + ら、～ | If… (conditional たら)
+= Make the plain past and add ら: 行[い]ったら, 安[やす]かったら, 暇[ひま]だったら, 雨[あめ]だったら. It means "if". The second part can be a wish, request or intention.
+e お金[かね]が あったら、旅行[りょこう]します。 | If I had money, I'd travel.
+e 雨[あめ]だったら、行[い]きません。 | If it rains, I won't go.
+t ＿＿、タクシーで 行[い]きましょう。（時間[じかん]が ありません → if） | じかんがなかったら / 時間[じかん]が なかったら / 時間[じかん]がなかったら | If we don't have time, let's take a taxi.
+t 安[やす]＿＿、買[か]いたいです。（安[やす]い → if） | かったら | If it's cheap, I want to buy it.
+t ＿＿、いっしょに 飲[の]みに 行[い]きませんか。（暇[ひま]です → if） | ひまだったら / 暇[ひま]だったら | If you're free, shall we go for a drink?
+
+@ V たら、～ | When / once… (certain to happen)
+= たら also means "when / once" for something that will surely happen. The second part happens after it.
+e 10時[じゅうじ]に なったら、出[で]かけましょう。 | Let's head out once it's ten.
+t 駅[えき]に ＿＿、電話[でんわ]して ください。（着[つ]きます） | ついたら / 着[つ]いたら | Please call me when you get to the station.
+o 仕事[しごと]が 終[お]わったら、 / いっしょに / 食事[しょくじ]しましょう。 | When work is over, let's eat together.
+
+@ V て / adj くて / N で も、～ | Even if…
+= て-form + も means "even if / even though": 雨[あめ]が 降[ふ]っても 行[い]きます "I'll go even if it rains". い-adjectives: くても; な-adjectives and nouns: でも.
+e いくら 考[かんが]えても、わかりません。 | However much I think about it, I don't understand.
+t ＿＿、毎日[まいにち] 練習[れんしゅう]します。（疲[つか]れています → even if） | つかれていても / 疲[つか]れていても | Even if I'm tired, I practise every day.
+t ＿＿、この 靴[くつ]を 買[か]います。（高[たか]い → even if） | たかくても / 高[たか]くても | Even if they're expensive, I'll buy these shoes.
+c 日曜日[にちようび]＿＿、働[はたら]かなければ なりません。 | でも / ても / くても / だったら | I have to work even on Sunday.
+
+@ もし / いくら | "If" and "however much"
+= もし strengthens a たら "if", and いくら strengthens a ても "however much". Both are optional.
+e もし 1億円[いちおくえん] あったら、世界[せかい]を 旅行[りょこう]したいです。 | If I had 100 million yen, I'd like to travel the world.
+c ＿＿ 説明[せつめい]しても、彼[かれ]は わかりません。 | いくら / もし / たら / ても | However much I explain, he doesn't get it.
+c ＿＿ 雨[あめ]が 降[ふ]ったら、試合[しあい]は 中止[ちゅうし]です。 | もし / いくら / どうして / なかなか | If it rains, the match will be cancelled.
+
+L 26
+@ 普通形[ふつうけい] + んです | Explaining or asking for an explanation
+= Plain form + んです adds an explanatory tone: giving a reason, or asking about something you noticed. After nouns and な-adjectives, use な: 休[やす]みなんです. It is spoken; don't overuse it.
+e どう したんですか。…頭[あたま]が 痛[いた]いんです。 | What's wrong? …I've got a headache.
+e どうして 遅[おく]れたんですか。…バスが 来[こ]なかったんです。 | Why were you late? …The bus didn't come.
+t 顔色[かおいろ]が 悪[わる]いですね。…ちょっと 熱[ねつ]が ＿＿んです。（あります） | ある | You look pale. …I have a bit of a fever.
+c あした 来[き]ませんか。…すみません、あしたは 仕事[しごと]＿＿んです。 | な / だ / の / で | Won't you come tomorrow? …Sorry, I have work tomorrow.
+c 日本語[にほんご]が 上手[じょうず]ですね。どこで 習[なら]った＿＿か。 | んです / んだ / なんです / ます | Your Japanese is good. Where did you learn it?
+
+@ V て いただけませんか | Very polite requests
+= て-form + いただけませんか is a more polite request than て ください. It often follows ～んですが to explain the situation first.
+e 日本語[にほんご]で 手紙[てがみ]を 書[か]いたんですが、ちょっと 見[み]て いただけませんか。 | I wrote a letter in Japanese; could you have a look at it?
+t すみませんが、もう 少[すこ]し ゆっくり ＿＿いただけませんか。（話[はな]します） | はなして / 話[はな]して | Excuse me, could you speak a little more slowly?
+o 使[つか]い方[かた]が わからないんですが、 / 教[おし]えて / いただけませんか。 | I don't know how to use it; could you show me?
+
+@ 疑問詞[ぎもんし] V たら いいですか | Asking for advice
+= Question word + たら いいですか asks what you should do: どこで 買[か]ったら いいですか "where should I buy it?".
+e 日本語[にほんご]が 上手[じょうず]に なりたいんですが、どう したら いいですか。 | I want to get better at Japanese; what should I do?
+t 切符[きっぷ]は どこで ＿＿いいですか。（買[か]います → たら） | かったら / 買[か]ったら | Where should I buy the ticket?
+c 書類[しょるい]は だれに 出[だ]したら ＿＿。 | いいですか / いいです / いけませんか / なりませんか | Who should I hand the documents in to?
+
+@ N(object) は 好[す]き / 上手[じょうず] / できます | Contrast with は
+= The が of 好[す]き, 上手[じょうず], できます, わかります and あります can change to は when you contrast or pick out the topic: 運動[うんどう]は 好[す]きじゃありません.
+e 料理[りょうり]は 好[す]きですが、掃除[そうじ]は 好[す]きじゃありません。 | I like cooking, but I don't like cleaning.
+c 英語[えいご]は わかりますが、中国語[ちゅうごくご]＿＿ わかりません。 | は / が / を / に | I understand English, but not Chinese.
+c 運動[うんどう]は 好[す]きですか。…テニス＿＿ 好[す]きですが、ゴルフは 好[す]きじゃありません。 | は / が / を / で | Do you like sport? …I like tennis, but not golf.
+
+L 27
+@ Potential verbs | Can do
+= Group I: change the i-sound before ます to an e-sound + ます (書[か]きます→書[か]けます). Group II: られます (食[た]べられます). Group III: できます, 来[こ]られます. Potential verbs act like Group II verbs.
+e わたしは 漢字[かんじ]が 少[すこ]し 読[よ]めます。 | I can read a few kanji.
+t 泳[およ]ぎます → ＿＿（potential） | およげます / 泳[およ]げます | potential of 泳[およ]ぎます
+t 食[た]べます → ＿＿（potential） | たべられます / 食[た]べられます | potential of 食[た]べます
+t 来[き]ます → ＿＿（potential） | こられます / 来[こ]られます | potential of 来[き]ます
+t 話[はな]します → ＿＿（potential） | はなせます / 話[はな]せます | potential of 話[はな]します
+
+@ Potential sentences with が | What you can do takes が
+= The object of a potential verb is usually marked with が instead of を: 日本語[にほんご]が 話[はな]せます.
+e トムさんは ひらがなが 書[か]けます。 | Tom can write hiragana.
+c わたしは 刺身[さしみ]＿＿ 食[た]べられません。 | が / を / で / に | I can't eat sashimi.
+o マリアさんは / ギターが / 弾[ひ]けます。 | Maria can play the guitar.
+
+@ 見[み]えます / 聞[き]こえます | Can be seen, can be heard
+= 見[み]えます and 聞[き]こえます mean something comes into view or reaches your ears on its own. Compare 見[み]られます / 聞[き]けます: you can see or hear it because the chance or means is there.
+e 部屋[へや]の 窓[まど]から 海[うみ]が 見[み]えます。 | I can see the sea from my room's window.
+e 新宿[しんじゅく]で 今[いま] その 映画[えいが]が 見[み]られます。 | You can see that film in Shinjuku now.
+c 鳥[とり]の 声[こえ]が ＿＿。 | 聞[き]こえます / 聞[き]けます / 聞[き]きます / 聞[き]いて います | I can hear birds singing.
+c この 店[みせ]で 映画[えいが]の DVDが ＿＿。 | 見[み]られます / 見[み]えます / 見[み]せます / 見[み]ます | You can watch film DVDs at this shop.
+
+@ できます (be completed) / しか～ない | Be built; "only"
+= できます also means "is ready / is built". しか + a negative verb means "only" and stresses that it's little: 1000円[せんえん]しか ありません.
+e 駅[えき]の 前[まえ]に 大[おお]きい スーパーが できました。 | A big supermarket has opened in front of the station.
+t ローマ字[じ]＿＿書[か]けません。（only） | しか | I can only write in rōmaji.
+c 財布[さいふ]に 500円[ごひゃくえん]しか ＿＿。 | ありません / あります / ありました / あるです | I only have 500 yen in my wallet.
+
+@ N は / N も (contrast and addition) | Particles for contrast
+= は can show contrast between two things, and も adds one more. They replace が and を, and can follow に, で or へ (には, でも).
+e 京都[きょうと]へは 行[い]きましたが、奈良[なら]へは 行[い]きませんでした。 | I went to Kyoto but not to Nara.
+c 東京[とうきょう]でも 大阪[おおさか]＿＿ 雪[ゆき]が 降[ふ]りました。 | でも / では / には / にも | It snowed in Tokyo and in Osaka too.
+c ワインは 飲[の]みますが、ビール＿＿ 飲[の]みません。 | は / が / を / も | I drink wine, but not beer.
+
+L 28
+@ V ます-stem ながら | Doing two things at once
+= ます-stem + ながら describes the background action done at the same time as the main action.
+e 音楽[おんがく]を 聞[き]きながら 料理[りょうり]を します。 | I cook while listening to music.
+t ガムを ＿＿ながら 運転[うんてん]します。（かみます） | かみ | I drive while chewing gum.
+t 働[はたら]き＿＿、大学[だいがく]で 勉強[べんきょう]して います。 | ながら | I study at university while working.
+o 歌[うた]を / 歌[うた]いながら / 踊[おど]りました。 | I danced while singing.
+
+@ V て います (habit) | Doing something regularly
+= て います also describes a habit or a continuing activity: 毎朝[まいあさ] ジョギングを して います.
+e 毎晩[まいばん] 日本語[にほんご]の ニュースを 聞[き]いて います。 | I listen to the Japanese news every evening.
+c 子[こ]どもの とき、毎晩[まいばん] 8時[はちじ]に 寝[ね]て ＿＿。 | いました / います / ください / あります | As a child I used to go to bed at eight every night.
+t 週[しゅう]に 2回[にかい] ダンス教室[きょうしつ]に ＿＿います。（通[かよ]います） | かよって / 通[かよ]って | I go to dance class twice a week.
+
+@ 普通形[ふつうけい]し、普通形[ふつうけい]し | Listing reasons
+= Plain form + し lists several points, often as reasons: "it's cheap, and it's close, and…". After nouns and な-adjectives, use だし.
+e この 店[みせ]は 安[やす]いし、おいしいし、よく 来[き]ます。 | This place is cheap and tasty, so I come often.
+t 鈴木[すずき]さんは 親切[しんせつ]＿＿、おもしろいし、みんなに 人気[にんき]が あります。 | だし | Mr Suzuki is kind and funny, so everyone likes him.
+c 雨[あめ]も 降[ふ]って いる＿＿、きょうは 出[で]かけません。 | し / て / から / ので | It's raining and all, so I won't go out today.
+o この アパートは / 駅[えき]から 近[ちか]いし、 / 静[しず]かだし、 / いいですよ。 | This flat is near the station and quiet, so it's good.
+
+@ それで / ～とき + particle | "So"; とき with particles
+= それで ("and so") links a reason to a result across sentences. とき can take particles like any noun: 子[こ]どもの ときから.
+e この 店[みせ]は 料理[りょうり]が おいしいです。それで、いつも 込[こ]んで います。 | This restaurant's food is good. That's why it's always crowded.
+c 駅[えき]から 近[ちか]いし、安[やす]いです。＿＿、この アパートに 決[き]めました。 | それで / それから / でも / ところで | It's close to the station and cheap. So I chose this flat.
+c 母[はは]は 若[わか]い ＿＿から、ずっと 歌[うた]が 好[す]きでした。 | ときから / とき / ときで / ときを | My mother has loved singing since she was young.
+
+L 29
+@ V て います (result of a change) | A state left behind
+= With verbs of change (開[あ]きます, 消[き]えます, 壊[こわ]れます…), て います describes the state that results: 窓[まど]が 開[あ]いて います "the window is open".
+e この いすは 壊[こわ]れて います。 | This chair is broken.
+t 電気[でんき]が ＿＿います。（消[き]えます, state） | きえて / 消[き]えて | The light is off.
+c 財布[さいふ]が 落[お]ちて ＿＿よ。 | います / あります / きます / しまいます | Your wallet has fallen on the floor.
+c 窓[まど]＿＿ 開[あ]いて います。 | が / を / に / で | The window is open.
+
+@ N は V て います | The changed state as topic
+= When the thing is the topic, it takes は: その 窓[まど]は 閉[し]まって います.
+e この 自動販売機[じどうはんばいき]は 壊[こわ]れて います。 | This vending machine is broken.
+o その / コップは / 汚[よご]れて います。 | That glass is dirty.
+c この 店[みせ]＿＿ もう 閉[し]まって いますよ。 | は / を / に / で | This shop is already closed, you know.
+
+@ V て しまいました / しまいます | Completion, regret
+= て + しまいました says something has been completely done, or happened and you regret it. て しまいます says you'll get it done.
+e 電車[でんしゃ]に 傘[かさ]を 忘[わす]れて しまいました。 | I left my umbrella on the train (sadly).
+e 宿題[しゅくだい]は 今晩[こんばん] やって しまいます。 | I'll get my homework done tonight.
+t パスポートを ＿＿しまいました。（なくします） | なくして | I've lost my passport.
+c ケーキは もう 全部[ぜんぶ] 食[た]べて ＿＿。 | しまいました / いました / ありました / おきました | I've already eaten all the cake.
+
+@ 場所[ばしょ]に 忘[わす]れます / どこかで・どこかに | Where you left something
+= The place where you leave or forget something takes に. どこかで / どこかに mean "somewhere".
+e タクシーに かばんを 忘[わす]れて しまいました。 | I left my bag in a taxi.
+c 電車[でんしゃ]＿＿ 傘[かさ]を 忘[わす]れました。 | に / で / を / へ | I left my umbrella on the train.
+c かぎを ＿＿ 落[お]として しまいました。 | どこかで / どこかを / どこも / どこでも | I've dropped my keys somewhere.
+
+L 30
+@ V て あります | Something has been done (on purpose)
+= Transitive verb て-form + あります describes a state that someone set up on purpose: 机[つくえ]の 上[うえ]に メモが 置[お]いて あります "a note has been left on the desk".
+e 壁[かべ]に カレンダーが 掛[か]けて あります。 | A calendar has been hung on the wall.
+t 冷蔵庫[れいぞうこ]に ビールが ＿＿あります。（冷[ひ]やします） | ひやして / 冷[ひ]やして | Beer has been chilled in the fridge.
+c 窓[まど]が 開[あ]けて ＿＿。（someone opened it on purpose） | あります / います / しまいます / みます | The window has been opened.
+c ドアが ＿＿ います。（it is just open; no one's intention） | 開[あ]いて / 開[あ]けて / 開[あ]く / 開[あ]け | The door is open.
+
+@ V て おきます | Doing something in advance
+= て + おきます means doing something ahead of time, or leaving something as it is.
+e 旅行[りょこう]の まえに、ホテルを 予約[よやく]して おきます。 | I'll book the hotel before the trip.
+t パーティーの まえに、飲[の]み物[もの]を ＿＿おきます。（買[か]います） | かって / 買[か]って | I'll buy drinks before the party.
+c 使[つか]った はさみは もとの 所[ところ]に 戻[もど]して ＿＿ ください。 | おいて / あって / しまって / いて | Please put the scissors back where they were after using them.
+o 会議[かいぎ]の まえに / 資料[しりょう]を / 読[よ]んで おきます。 | I'll read the documents before the meeting.
+
+@ まだ V て います / とか | Still; "things like"
+= まだ + て います means "still doing / still in that state". とか lists examples like や, and is more casual.
+e まだ 雨[あめ]が 降[ふ]って います。 | It's still raining.
+c 子[こ]どもは ＿＿ 寝[ね]て います。 | まだ / もう / なかなか / ぜひ | The child is still asleep.
+c 休[やす]みの 日[ひ]は 掃除[そうじ]＿＿ 洗濯[せんたく]とかを します。 | とか / を / が / で | On days off I do cleaning, laundry and such.
