@@ -1290,7 +1290,7 @@ function renderGrammar(cur) {
     const yours = !cur.ok && cur.yourText ? `<br><span class="small">You answered <span lang="ja">${esc(cur.yourText)}</span>${cur.hint ? ` · ${esc(cur.hint)}` : ''}</span>` : '';
     after = `${fbLine(cur.ok, '')}<div class="gfull"><span class="jp" lang="ja">${q.k === 'o' ? jpHTML(q.p.join(' ')) : jpHTML(stripCtx(q.s.replace(BLANK, q.k === 'c' ? q.o[0] : (q.ap && q.ap[0]) || q.a[0])))}</span>${sayBtn(normSay(q))}${yours}</div>
       <details class="allr"><summary>${esc(p.t.replace(FURI_RE, '$1'))}: the rule</summary><p class="gx" style="margin-top:6px">${esc(p.x)}</p>${examplesHTML(p)}</details>
-      <div class="row gtools">${AI.sample ? `<button class="btn ghost small" type="button" data-act="gwrite" data-id="${cur.id}">✦ Write your own sentence</button>` : ''}<button class="btn ghost small" type="button" data-act="report" data-id="${cur.id}" data-qi="${cur.qi}">Report a problem</button></div>`;
+      <div class="row gtools"><button class="btn ghost small" type="button" data-act="report" data-id="${cur.id}" data-qi="${cur.qi}">Report a problem</button></div>`;
     controls = SES.practice ? practiceButtons(cur.ok ? 1 : 0) : gradeButtons(cur.id, cur.ok ? 3 : 1);
   }
   const body = `<div class="tcard">${gMeta(p, c, `<span class="chip">${esc(kindTxt)}</span>`)}<p class="gpt"><span lang="ja">${jpHTML(p.t)}</span></p>${prompt}${en}${after}</div>${area}`;
@@ -1338,58 +1338,6 @@ function doGOrder() {
   if (cur.built.length !== q.p.length) return;
   const mine = cur.built.map(i => jpPlain(q.p[i])).join(''), want = q.p.map(jpPlain).join('');
   gDone(mine === want, { yourText: cur.built.map(i => jpPlain(q.p[i])).join(' ') });
-}
-
-// ---- Claude add-on: check a sentence the learner writes (only when the page can ask Claude)
-const AI = { sample: null, busy: false };
-async function aiCheck(p, text) {
-  const prompt = `You are a patient Japanese teacher. The learner studies with Minna no Nihongo and has reached at most lesson ${Math.max(p.l, 1)} of 50. They are practising this grammar point:
-"${jpPlain(p.t)}" (${p.s}). Rule: ${p.x}
-
-The learner wrote this sentence to practise it:
-"""${text}"""
-
-Judge it. Reply with JSON only, no prose around it, in this shape:
-{"verdict":"correct"|"minor"|"wrong","uses_point":true|false,"corrected":"the sentence corrected (or unchanged if correct), in Japanese","reading":"the corrected sentence in hiragana only","english":"what the corrected sentence means","notes":"1-3 short sentences in English: what was wrong and the rule, or praise if correct. Do not use grammar beyond lesson ${p.l}."}`;
-  let out;
-  if (typeof AI.sample.json === 'function') out = await AI.sample.json(prompt, { modelTier: 'default' });
-  else { const r = await AI.sample(prompt, { modelTier: 'default' }); out = JSON.parse((r.text.match(/\{[\s\S]*\}/) || ['{}'])[0]); }
-  return out || {};
-}
-function writeDlg(id) {
-  const p = gOf(id);
-  if (!p || !AI.sample) return;
-  const el = $('#dlg');
-  el.innerHTML = `<div class="box wide" role="dialog" aria-modal="true" aria-labelledby="dlgT"><h3 id="dlgT">Write your own sentence</h3>
-    <p class="small muted">Use <span lang="ja">${jpHTML(p.t)}</span> in a sentence of your own. Claude checks it. This is not graded, and nothing is added to your schedule.</p>
-    <textarea id="wIn" lang="ja" rows="3" placeholder="Type in romaji or kana" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
-    <div id="wOut" class="wout" aria-live="polite"></div>
-    <div class="row"><button class="btn" type="button" id="dlgNo">Close</button><button class="btn primary" type="button" id="wGo">Check with Claude</button></div></div>`;
-  el.hidden = false;
-  const ta = $('#wIn');
-  try { WK.bind(ta, { IMEMode: 'toHiragana' }); } catch (e) { /* plain textarea */ }
-  const close = () => { try { WK.unbind(ta); } catch (e) { /* not bound */ } el.hidden = true; el.innerHTML = ''; document.removeEventListener('keydown', key, true); };
-  const key = e => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } };
-  document.addEventListener('keydown', key, true);
-  $('#dlgNo').onclick = close;
-  $('#wGo').onclick = async () => {
-    const text = ta.value.trim(), out = $('#wOut');
-    if (!text || AI.busy) return;
-    AI.busy = true; $('#wGo').disabled = true; out.textContent = 'Claude is reading your sentence…';
-    try {
-      const r = await aiCheck(p, text);
-      const v = { correct: ['ok', 'Correct'], minor: ['minor', 'Almost'], wrong: ['bad', 'Not quite'] }[r.verdict] || ['minor', 'Checked'];
-      out.innerHTML = `<p class="wv ${v[0]}"><b>${v[1]}</b>${r.uses_point === false ? ' · this sentence does not use the grammar point' : ''}</p>
-        <p class="jp" lang="ja" style="font-size:20px;margin:0">${esc(r.corrected || '')}</p><p class="small muted" lang="ja" style="margin:0">${esc(r.reading || '')}</p>
-        <p class="small" style="margin:4px 0 8px">${esc(r.english || '')}</p><p style="margin:0">${esc(r.notes || '')}</p>`;
-    } catch (e) {
-      const c = e && e.code;
-      if (c === 'not_granted') { AI.sample = null; out.textContent = 'Asking Claude is turned off for this page.'; }
-      else if (c === 'rate_limited') out.textContent = 'Claude is busy right now. Try again in a minute.';
-      else out.textContent = 'Claude could not check this one. Try again.';
-    } finally { AI.busy = false; const b = $('#wGo'); if (b) b.disabled = false; }
-  };
-  ta.focus();
 }
 
 // ---- problem reports: to the shared db inside Claude, to GitHub issues on the static copy
@@ -1448,8 +1396,7 @@ function viewGrammarPoint(pid) {
     <h1 class="jp" lang="ja" style="font-weight:600">${jpHTML(p.t)}</h1><p class="gsub" style="margin-top:-8px">${esc(p.s)}</p>
     <div class="grid2">
       <section class="panel"><h2 style="margin-top:0">How it works</h2><p class="gx">${esc(p.x)}</p><h3>Examples</h3>${examplesHTML(p)}
-        <div class="row gtools"><button class="btn" type="button" data-act="gprac" data-id="${p.gid}">Practise this point</button>${AI.sample ? `<button class="btn" type="button" data-act="gwrite" data-id="${p.gid}">✦ Write your own sentence</button>` : ''}<button class="btn ghost" type="button" data-act="report" data-id="${p.gid}" data-qi="">Report a problem</button></div>
-        ${AI.sample ? '' : '<p class="small muted" style="margin:10px 0 0">Open this app inside Claude while signed in to have Claude check sentences you write.</p>'}</section>
+        <div class="row gtools"><button class="btn" type="button" data-act="gprac" data-id="${p.gid}">Practise this point</button><button class="btn ghost" type="button" data-act="report" data-id="${p.gid}" data-qi="">Report a problem</button></div></section>
       <section class="panel"><h2 style="margin-top:0">Your card</h2>${srsBlock(p.gid, 'grammar card')}
         <p class="small muted" style="margin-top:10px">${p.q.length} exercises; each review picks one.</p>
         <div class="row" style="margin-top:12px"><button class="btn" type="button" data-act="susp" data-id="${p.gid}" data-on="${isSusp(c) ? 0 : 1}">${isSusp(c) ? 'Unsuspend' : 'Suspend card'}</button></div></section>
@@ -1809,7 +1756,6 @@ function viewOptions() {
       <div class="opt"><label for="o-romaji">Show romaji next to readings</label><span class="switch"><input id="o-romaji" type="checkbox" data-set="romaji" ${s.romaji ? 'checked' : ''}><i></i></span></div>
       ${Store.mode === 'local' ? `<div class="opt"><label for="o-bnag">Ask to save a backup after each study session</label><span class="switch"><input id="o-bnag" type="checkbox" data-set="backupNag" ${s.backupNag ? 'checked' : ''}><i></i></span><span class="d">Only when there are answers not yet in a backup.</span></div>` : ''}
       <div class="opt"><label for="o-furi">Furigana in grammar sentences</label><span class="switch"><input id="o-furi" type="checkbox" data-set="furi" ${s.furi ? 'checked' : ''}><i></i></span></div>
-      <div class="opt"><span>Ask Claude</span><span class="chip">${AI.sample ? 'available' : 'not here'}</span><span class="d">${AI.sample ? 'In grammar, “Write your own sentence” has Claude check sentences you write.' : 'Open this app inside Claude while signed in to have Claude check sentences you write in grammar.'}</span></div>
     </section>
   </div>
   <div class="grid2" style="margin-top:16px">
@@ -1971,7 +1917,6 @@ const ACT = {
   gplace: el => doGPlace(Number(el.dataset.pi)),
   gunplace: el => doGUnplace(Number(el.dataset.n)),
   gorder: () => doGOrder(),
-  gwrite: el => writeDlg(el.dataset.id),
   report: el => reportDlg(el.dataset.id, el.dataset.qi),
   gprac: el => { const p = gOf(el.dataset.id); if (p) openSession({ practice: true, kind: 'practice', main: p.q.map(() => p.gid), learn: [], gfocus: p.gid, gnext: 0 }); },
   export: () => exportBackup(),
@@ -2043,14 +1988,13 @@ async function boot() {
   S.ready = true;
   $('#boot').hidden = true;
   Voice.init();
-  if (window.claude && typeof window.claude.use === 'function') window.claude.use('sample').then(sm => { AI.sample = sm || null; if (AI.sample && S.ready && !SES.on) render(); }, () => {});
   render();
   const before = S.settings.retention;
   await Store.connect();
   if (S.settings.retention !== before) await initSched();
   if (!SES.on) render(); else updateChrome();
 }
-if (location.hostname === 'localhost') window.__jk = { S, SES, Store, AI, gOf, startGrammarCard, doGPick, doGCheck, doGOrder, doGPlace, qFull, jpHTML, buildStudy, newPool, newLimits, wordUnlocked, search, answer, dayKey, dayEnd, streakInfo, readingCandidates, nearMiss, meaningOptions, kanjiOptions, altFor, previewAll, card, wordOf, render };
+if (location.hostname === 'localhost') window.__jk = { S, SES, Store, gOf, startGrammarCard, doGPick, doGCheck, doGOrder, doGPlace, qFull, jpHTML, buildStudy, newPool, newLimits, wordUnlocked, search, answer, dayKey, dayEnd, streakInfo, readingCandidates, nearMiss, meaningOptions, kanjiOptions, altFor, previewAll, card, wordOf, render };
 boot();
 
 })();
