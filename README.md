@@ -1,4 +1,4 @@
-# Kanji & grammar
+# Nihongo Study
 
 A study app for Japanese: the 2,136 jōyō kanji, a word quiz, and 206 grammar points in the lesson order of *Minna no Nihongo* Shokyu I–II (lessons 1–50), all scheduled with FSRS spaced repetition.
 
