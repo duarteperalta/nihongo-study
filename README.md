@@ -4,7 +4,9 @@ A study app for Japanese: the 2,136 jōyō kanji, a word quiz, and 206 grammar p
 
 Open `index.html` from any web host (GitHub Pages works). No account is needed. Progress is saved in your browser, so use **Options → Export backup** now and then; a backup can be imported on another device.
 
-The grammar explanations, example sentences and exercises were written for this app and are not taken from the textbook. Use **Report a problem** on any exercise if something looks wrong.
+The grammar explanations, example sentences and exercises were written for this app and are not taken from the textbook. The page counts visits with [GoatCounter](https://www.goatcounter.com/) (no cookies, nothing personal), so we can see whether the app is being used. Study progress never leaves your browser.
+
+Use **Report a problem** on any exercise if something looks wrong.
 
 Data: KANJIDIC2 and JMdict (EDRDG, CC BY-SA 4.0), JLPT lists by Jonathan Waller (CC BY), FSRS via ts-fsrs (MIT), romaji input via WanaKana (MIT).
 
