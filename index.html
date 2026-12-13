@@ -342,6 +342,8 @@ body:not(.has-audio) .speaktest{display:none}
 .fcp-key{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}
 .fcn small{display:block;font-size:11px;line-height:1;color:var(--muted)}
 .fcr{min-height:26px}
+.lvlup{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin-bottom:14px;border-color:color-mix(in srgb,var(--ok) 50%,transparent);background:color-mix(in srgb,var(--ok) 8%,var(--paper))}
+.lvlup p{flex:1 1 260px}
 </style>
 </head>
 <body>
@@ -643,6 +645,18 @@ function interleave(a, b) {
   for (let i = 0; i < n; i++) {
     const wantB = bi < b.length && (ai >= a.length || (bi + 1) / (b.length + 1) <= (i + 1) / (n + 1));
     out.push(wantB ? b[bi++] : a[ai++]);
+  }
+  return out;
+}
+function levelSuggestions() {
+  const st = S.settings, out = [], pct = ids => { let m = 0, n = 0; for (const id of ids) { const c = card(id); if (isSusp(c)) continue; n++; if (cat(c) === 'm') m++; } return n ? m / n : 0; };
+  if (st.kanjiMax > 1) {
+    const p = pct(S.kanjiOrder.filter(id => S.kById.get(id).j >= st.kanjiMax));
+    if (p >= 0.8) out.push({ key: 'kanjiMax', to: st.kanjiMax - 1, text: `${Math.floor(p * 100)}% of your kanji up to N${st.kanjiMax} are mature (reviewed at intervals of 3 weeks or more).`, btn: `Open N${st.kanjiMax - 1} kanji` });
+  }
+  if (st.grammarMax && st.grammarMax < 50) {
+    const p = pct(S.gOrder.filter(id => gOf(id).l <= st.grammarMax)), to = Math.min(50, st.grammarMax + 5);
+    if (p >= 0.8) out.push({ key: 'grammarMax', to, text: `${Math.floor(p * 100)}% of grammar up to lesson ${st.grammarMax} is mature (reviewed at intervals of 3 weeks or more).`, btn: `Open lessons ${st.grammarMax + 1}–${to}` });
   }
   return out;
 }
@@ -1519,6 +1533,7 @@ function viewStudy() {
   const conn = Store.mode === 'connecting' ? '<div class="banner">Loading your saved progress…</div>' : '';
   const first = !S.cards.size ? `<div class="panel" style="margin-bottom:18px"><h2 style="margin-top:0">How it works</h2><p>New kanji arrive in JLPT order, N5 first, ${S.settings.newKanji} a day. Each card asks for the meaning and the key readings; grade yourself honestly and FSRS schedules the next review.</p><p>A word joins the word quiz once you have learned all of its kanji. If you already know a kanji, press <b>Easy</b> and it will come back in about a week.</p><p style="margin:0">Grammar follows the lessons of <i>Minna no Nihongo</i>, ${S.settings.newGrammar} points a day: read the rule, then do an exercise. Points you already know: answer, then press <b>Easy</b>.</p></div>` : '';
   $('#view-study').innerHTML = `${conn}<h1>${esc(dateTxt)}</h1><p class="muted" style="margin-top:-6px">${sub}</p>${rc && rc.due ? `<p class="small capline">${rc.due > rc.cap ? `${fmtInt(rc.due)} reviews due; each session takes up to ${fmtInt(rc.cap)}. Do another session for the rest, or leave them for tomorrow.` : `Session limit ${fmtInt(rc.cap)} reviews: all ${fmtInt(rc.due)} due reviews fit in one session.`}${blocked ? ' New cards come once your due reviews fit in a session with room to spare.' : ''}</p>` : ''}${first}${Store.mode === 'local' && !window.claude ? backupPanel() : ''}
+    ${levelSuggestions().map(x => `<div class="panel lvlup" role="status"><p style="margin:0"><b>Ready for more?</b> ${esc(x.text)}</p><button class="btn primary" type="button" data-act="openlvl" data-k="${x.key}" data-v="${x.to}">${esc(x.btn)}</button></div>`).join('')}
     <div class="today">
       <article class="deckcard"><h2><span class="jp" lang="ja">漢</span>Kanji</h2>
         <div class="counts"><div class="due"><b>${fmtInt(due.k)}</b><span>due</span></div><div class="new"><b>${fmtInt(newK)}</b><span>new today</span></div><div><b>${fmtInt(startedK)}</b><span>of 2,136 started</span></div></div>
@@ -1965,6 +1980,12 @@ const ACT = {
   pracStart: () => startPractice(Object.assign({}, pracState())),
   susp: el => { setSuspended(el.dataset.id, el.dataset.on === '1'); render(); },
   more: () => { dictLimit += 100; runSearch(); },
+  openlvl: el => {
+    const k = el.dataset.k, v = Number(el.dataset.v);
+    if (k !== 'kanjiMax' && k !== 'grammarMax') return;
+    S.settings[k] = v; S.settings = normalizeSettings(S.settings); Store.settingsChanged(); render();
+    toast(k === 'kanjiMax' ? `N${v} kanji opened. New ones start arriving in today’s sessions.` : `Lessons up to ${v} opened. New grammar points start arriving in today’s sessions.`);
+  },
   gtry: () => { if (SES.cur && SES.cur.typ === 'g' && SES.cur.stage === 'learn') { SES.cur.stage = 'ask'; renderCard(); } },
   gpick: el => doGPick(Number(el.dataset.i)),
   gcheck: () => doGCheck(false),
