@@ -648,8 +648,7 @@ function reviewsToday() {
 function reviewCap() {
   const cap = S.settings.maxReviews;
   if (!cap) return null;
-  const done = reviewsToday(), left = Math.max(0, cap - done);
-  return { cap, done, left, due: dueLists('all').rev.length };
+  return { cap, left: cap, due: dueLists('all').rev.length };
 }
 function buildStudy(kind) {
   let { rev, lrn } = dueLists(kind);
@@ -1514,7 +1513,7 @@ function viewStudy() {
   }
   const conn = Store.mode === 'connecting' ? '<div class="banner">Loading your saved progress…</div>' : '';
   const first = !S.cards.size ? `<div class="panel" style="margin-bottom:18px"><h2 style="margin-top:0">How it works</h2><p>New kanji arrive in JLPT order, N5 first, ${S.settings.newKanji} a day. Each card asks for the meaning and the key readings; grade yourself honestly and FSRS schedules the next review.</p><p>A word joins the word quiz once you have learned all of its kanji. If you already know a kanji, press <b>Easy</b> and it will come back in about a week.</p><p style="margin:0">Grammar follows the lessons of <i>Minna no Nihongo</i>, ${S.settings.newGrammar} points a day: read the rule, then do an exercise. Points you already know: answer, then press <b>Easy</b>.</p></div>` : '';
-  $('#view-study').innerHTML = `${conn}<h1>${esc(dateTxt)}</h1><p class="muted" style="margin-top:-6px">${sub}</p>${rc ? `<p class="small capline">Daily review limit ${fmtInt(rc.cap)}: ${fmtInt(rc.done)} done, ${fmtInt(rc.left)} left today.${blocked ? ' New cards are paused for today; reviews over the limit move to tomorrow.' : ''}</p>` : ''}${first}${Store.mode === 'local' && !window.claude ? backupPanel() : ''}
+  $('#view-study').innerHTML = `${conn}<h1>${esc(dateTxt)}</h1><p class="muted" style="margin-top:-6px">${sub}</p>${rc && rc.due ? `<p class="small capline">${rc.due > rc.cap ? `${fmtInt(rc.due)} reviews due; each session takes up to ${fmtInt(rc.cap)}. Do another session for the rest, or leave them for tomorrow.` : `Session limit ${fmtInt(rc.cap)} reviews: all ${fmtInt(rc.due)} due reviews fit in one session.`}${blocked ? ' New cards come once your due reviews fit in a session with room to spare.' : ''}</p>` : ''}${first}${Store.mode === 'local' && !window.claude ? backupPanel() : ''}
     <div class="today">
       <article class="deckcard"><h2><span class="jp" lang="ja">漢</span>Kanji</h2>
         <div class="counts"><div class="due"><b>${fmtInt(due.k)}</b><span>due</span></div><div class="new"><b>${fmtInt(newK)}</b><span>new today</span></div><div><b>${fmtInt(startedK)}</b><span>of 2,136 started</span></div></div>
@@ -1762,7 +1761,7 @@ function viewStats() {
     </div>
     <div class="grid2" style="margin-top:16px">
       <section class="panel"><h2 style="margin-top:0">Kanji by JLPT level</h2><div class="lvls">${levelRows('k')}</div><h2>Words by JLPT level</h2><div class="lvls">${levelRows('w')}</div><h2>Grammar by book</h2><div class="lvls">${grammarRows()}</div><p class="small muted" style="margin:10px 0 0">Words are counted by their 漢字 → English card. JLPT levels are Jonathan Waller's community lists; the JLPT has published no official lists since 2010.</p></section>
-      <section class="panel"><h2 style="margin-top:0">Due over the next 30 days</h2><p class="small muted" style="margin-top:-6px">${fmtInt(fc[0])} due today (including any overdue), ${fmtInt(fc.slice(1, 8).reduce((a, b) => a + b, 0))} over the next 7 days.${capN ? ` Days over your limit of ${fmtInt(capN)} are marked in red; the extra reviews roll over.` : ''}</p><div class="fc">${fcRows}</div><div class="legend"><span><i style="background:var(--shu)"></i>Kanji</span><span><i style="background:var(--ai)"></i>Words</span><span><i style="background:var(--ok)"></i>Grammar</span></div></section>
+      <section class="panel"><h2 style="margin-top:0">Due over the next 30 days</h2><p class="small muted" style="margin-top:-6px">${fmtInt(fc[0])} due today (including any overdue), ${fmtInt(fc.slice(1, 8).reduce((a, b) => a + b, 0))} over the next 7 days.${capN ? ` Days with more than ${fmtInt(capN)} reviews (your session limit) are marked in red: they take more than one session.` : ''}</p><div class="fc">${fcRows}</div><div class="legend"><span><i style="background:var(--shu)"></i>Kanji</span><span><i style="background:var(--ai)"></i>Words</span><span><i style="background:var(--ok)"></i>Grammar</span></div></section>
     </div>`;
 }
 
@@ -1781,7 +1780,7 @@ function viewOptions() {
       ${num('newGrammar', 'New grammar points per day', 'In Minna no Nihongo lesson order, lesson 1 first.')}
       <div class="opt"><label for="o-kanjiMax">Highest kanji level</label><select id="o-kanjiMax" data-set="kanjiMax">${[[0, 'No limit'], [5, 'N5 only'], [4, 'Up to N4'], [3, 'Up to N3'], [2, 'Up to N2'], [1, 'Up to N1']].map(([v, l]) => `<option value="${v}" ${v === s.kanjiMax ? 'selected' : ''}>${l}</option>`).join('')}</select><span class="d">No new kanji above this level. Reviews carry on. Kanji outside the JLPT lists only come with “No limit”.</span></div>
       <div class="opt"><label for="o-grammarMax">Last grammar lesson</label><select id="o-grammarMax" data-set="grammarMax"><option value="0" ${s.grammarMax ? '' : 'selected'}>No limit</option>${Array.from({ length: 50 }, (_, i) => i + 1).map(l => `<option value="${l}" ${l === s.grammarMax ? 'selected' : ''}>Up to lesson ${l}</option>`).join('')}</select><span class="d">No new grammar points after this lesson. Reviews carry on.</span></div>
-      <div class="opt"><label for="o-maxReviews">Maximum reviews per day</label><input id="o-maxReviews" type="number" min="0" max="999" inputmode="numeric" value="${s.maxReviews}" data-set="maxReviews"><span class="d">0 means no limit. Counts reviews of cards you’ve already learned. When the limit is reached, new cards stop for the day and the rest of the reviews move to tomorrow, most overdue first.</span></div>
+      <div class="opt"><label for="o-maxReviews">Maximum reviews per session</label><input id="o-maxReviews" type="number" min="0" max="999" inputmode="numeric" value="${s.maxReviews}" data-set="maxReviews"><span class="d">0 means no limit. Each session takes at most this many reviews of cards you’ve already learned, most overdue first; start another session for more. New cards only join a session when all due reviews fit under the limit.</span></div>
       <div class="opt"><label for="o-retention">Target recall: <b id="retv">${Math.round(s.retention * 100)}%</b></label><input id="o-retention" type="range" min="0.8" max="0.95" step="0.01" value="${s.retention}" data-set="retention"><span class="d">FSRS schedules each card so you should still recall it this often when it comes back. Higher means more reviews.</span></div>
       <div class="opt"><label for="o-rollover">New day starts at</label><select id="o-rollover" data-set="rollover">${[0, 1, 2, 3, 4, 5, 6].map(h => `<option value="${h}" ${h === s.rollover ? 'selected' : ''}>${pad2(h)}:00</option>`).join('')}</select><span class="d">Late-night study before this hour counts for the day before.</span></div>
     </section>
